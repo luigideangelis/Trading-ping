@@ -4,6 +4,30 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-28
 
+### 22:28 UTC — Position poll (Job B)
+- 20 signals
+- NEW SHORT MET x3 (0xefba0f56...)
+- NEW SHORT TAO x5 (0x5bc43f38...)
+- NEW SHORT ZEC x5 (0x5bc43f38...)
+- NEW SHORT BTC x20 (0x5bc43f38...)
+- NEW SHORT PUMP x5 (0x5bc43f38...)
+- NEW SHORT XPL x10 (0x5bc43f38...)
+- NEW SHORT AERO x3 (0x5bc43f38...)
+- NEW LONG FET x5 (0x5bc43f38...)
+- NEW SHORT STRK x5 (0x5bc43f38...)
+- NEW SHORT MON x3 (0x5bc43f38...)
+- NEW SHORT XMR x5 (0x5bc43f38...)
+- NEW SHORT LDO x5 (0x5bc43f38...)
+- NEW SHORT VVV x3 (0x5bc43f38...)
+- NEW SHORT HBAR x5 (0x5bc43f38...)
+- NEW SHORT CFX x5 (0x5bc43f38...)
+- NEW SHORT ZRO x5 (0x5bc43f38...)
+- NEW SHORT USELESS x3 (0x5bc43f38...)
+- NEW SHORT GRASS x3 (0x5bc43f38...)
+- NEW LONG WLFI x5 (0x5bc43f38...)
+- NEW SHORT ENA x10 (0x5bc43f38...)
+- Portfolio equity: $19,738.19 (+97.38%)
+
 ### 17:29 UTC — Daily refresh (Job A)
 - Leaderboard: 46951 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
