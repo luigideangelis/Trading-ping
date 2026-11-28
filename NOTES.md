@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-28
 
+### 17:29 UTC — Daily refresh (Job A)
+- Leaderboard: 46951 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x45d26f28196d226497130c4bac709d808fed4029
+-   +0xefba0f56eef05f6a7d614ce519d2e284b46d3583
+-   +0x5bc43f38c2ddcd85857f218674cd384f172c3b0c
+-   -0x28cee4465f95720cb8464d56faea656751119040
+-   -0xc435249d0e837efa5eb431ad74c9fa8889f2c905
+-   -0x4fd04553468610e5a88a2cffa38e057c954312da
+- #1 0xa0f2e2f7... acc=$2,411,361 month=$696,804 edge=1225bps
+- #2 0x45d26f28... acc=$49,792,666 month=$43,087,288 edge=55547bps
+- #3 0xefba0f56... acc=$17,753,922 month=$287,104 edge=161bps
+- #4 0x03ef8f73... acc=$12,008,842 month=$2,732,590 edge=3475bps
+- #5 0x5bc43f38... acc=$4,012,125 month=$2,372,245 edge=2272bps
+- Current positions across the shortlist:
+-   0xa0f2e2f7... 1 positions: SHORT LIT x2
+-   0x45d26f28... 49 positions: SHORT BTC x20, SHORT ETH x20, SHORT ATOM x5, SHORT SOL x20, SHORT AVAX x10, SHORT BNB x10, SHORT OP x5, SHORT ARB x10, SHORT DOGE x10, SHORT kPEPE x10, SHORT CRV x10, SHORT LINK x10, SHORT STX x5, SHORT XRP x20, SHORT AAVE x10, SHORT TRX x10, SHORT kSHIB x10, SHORT UNI x10, SHORT SEI x5, SHORT ZRO x5, SHORT NEAR x10, SHORT FIL x5, SHORT kBONK x10, SHORT ONDO x10, SHORT TAO x5, SHORT kFLOKI x5, SHORT ETHFI x5, SHORT ENA x10, SHORT POL x5, SHORT MOODENG x3, SHORT GRASS x3, SHORT HYPE x10, SHORT VIRTUAL x5, SHORT PENGU x5, SHORT FARTCOIN x7, SHORT SPX x5, SHORT VVV x3, SHORT INIT x3, SHORT SYRUP x3, SHORT PUMP x3, SHORT XPL x5, SHORT ASTER x3, SHORT APEX x3, SHORT 2Z x3, SHORT ZEC x5, SHORT MON x5, SHORT LIT x3, SHORT CHIP x3, SHORT CASHCAT x3
+-   0xefba0f56... 1 positions: SHORT MET x3
+-   0x03ef8f73... 1 positions: SHORT HYPE x10
+-   0x5bc43f38... 19 positions: SHORT BTC x20, SHORT LDO x5, SHORT CFX x5, SHORT ZRO x5, LONG FET x5, SHORT STRK x5, SHORT TAO x5, SHORT ENA x10, SHORT HBAR x5, SHORT GRASS x3, SHORT VVV x3, SHORT PUMP x5, SHORT XPL x10, LONG WLFI x5, SHORT ZEC x5, SHORT MON x3, SHORT AERO x3, SHORT XMR x5, SHORT USELESS x3
+
 ### 16:00 UTC — Position poll (Job B)
 - 2 signals
 - CLOSED SHORT BTC x20 (0xabe67249...) — trader no longer on shortlist
