@@ -1,46 +1,46 @@
 {
-  "account_value": 356910.451411,
+  "account_value": 350635.425699,
   "positions": [
     {
       "coin": "NEAR",
       "side": "SHORT",
       "size": 100000.0,
       "entry_price": 5.02214,
-      "position_value_usd": 293230.0,
+      "position_value_usd": 292800.0,
       "leverage": 10,
-      "unrealized_pnl": 208984.888489,
-      "liquidation_price": 31.8766080405
+      "unrealized_pnl": 209414.888489,
+      "liquidation_price": 31.8054851937
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 500.0,
       "entry_price": 1254.6799,
-      "position_value_usd": 362680.0,
+      "position_value_usd": 360030.0,
       "leverage": 10,
-      "unrealized_pnl": 264659.956,
-      "liquidation_price": 6514.2216081048
+      "unrealized_pnl": 267309.956,
+      "liquidation_price": 6495.5570387467
     },
     {
       "coin": "XMR",
       "side": "SHORT",
       "size": 1500.0,
       "entry_price": 495.947,
-      "position_value_usd": 630585.0,
+      "position_value_usd": 639952.5,
       "leverage": 5,
-      "unrealized_pnl": 113335.56544,
-      "liquidation_price": 2262.3005116697
+      "unrealized_pnl": 103968.06544,
+      "liquidation_price": 2264.2931486921
     },
     {
       "coin": "UNI",
       "side": "SHORT",
       "size": 14400.0,
       "entry_price": 7.08131,
-      "position_value_usd": 67392.0,
+      "position_value_usd": 66556.8,
       "leverage": 10,
-      "unrealized_pnl": 34578.95357,
-      "liquidation_price": 205.6821391703
+      "unrealized_pnl": 35414.15357,
+      "liquidation_price": 205.1600916231
     }
   ],
-  "timestamp_ms": 1795923160264
+  "timestamp_ms": 1795957271670
 }

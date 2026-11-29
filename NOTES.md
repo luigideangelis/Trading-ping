@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-11-29
+
+### 13:01 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG LIT x5 (0x47f5a639...) — trader no longer on shortlist
+- Portfolio equity: $19,809.24 (+98.09%)
+
 ## 2026-11-28
 
 ### 22:28 UTC — Position poll (Job B)
