@@ -4,6 +4,31 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-11-29
 
+### 21:36 UTC — Position poll (Job B)
+- 21 signals
+- NEW LONG LIT x5 (0x5f94a519...)
+- NEW SHORT APT x10 (0x5f94a519...)
+- NEW SHORT ADA x10 (0x5f94a519...)
+- NEW SHORT WLFI x5 (0x5f94a519...)
+- NEW SHORT XRP x20 (0x5f94a519...)
+- NEW LONG GRASS x3 (0x5f94a519...)
+- NEW LONG NEAR x10 (0x5f94a519...)
+- NEW LONG ZEC x10 (0x5f94a519...)
+- NEW SHORT TRUMP x8 (0x5f94a519...)
+- NEW LONG ENA x10 (0x5f94a519...)
+- NEW LONG HYPE x10 (0x5f94a519...)
+- NEW SHORT ONDO x9 (0x5f94a519...)
+- NEW SHORT ATOM x5 (0x5f94a519...)
+- NEW SHORT DOT x10 (0x5f94a519...)
+- NEW LONG ETHFI x5 (0x5f94a519...)
+- NEW SHORT ARB x10 (0x5f94a519...)
+- NEW SHORT SUI x10 (0x5f94a519...)
+- NEW LONG PUMP x10 (0x5f94a519...)
+- NEW LONG SYRUP x3 (0x5f94a519...)
+- NEW SHORT ETH x20 (0xfce053a5...)
+- NEW SHORT HYPE x3 (0xfce053a5...)
+- Portfolio equity: $19,497.39 (+94.97%)
+
 ### 17:44 UTC — Daily refresh (Job A)
 - Leaderboard: 47100 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
