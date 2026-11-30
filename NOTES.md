@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-11-30
+
+### 14:59 UTC — Position poll (Job B)
+- 1 signals
+- NEW LONG BTC x20 (0xfce053a5...)
+- Portfolio equity: $19,454.31 (+94.54%)
+
 ## 2026-11-29
 
 ### 21:36 UTC — Position poll (Job B)
