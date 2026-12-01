@@ -1,26 +1,26 @@
 {
-  "account_value": 222358.761628,
+  "account_value": 276362.298231,
   "positions": [
     {
       "coin": "MEGA",
       "side": "SHORT",
       "size": 766605.0,
       "entry_price": 0.045521,
-      "position_value_usd": 28747.6875,
+      "position_value_usd": 29886.095925,
       "leverage": 3,
-      "unrealized_pnl": 6149.196674,
-      "liquidation_price": 1.3426091809
+      "unrealized_pnl": 5010.788249,
+      "liquidation_price": 1.5180924279
     },
     {
       "coin": "BTC",
       "side": "LONG",
       "size": 36.94944,
       "entry_price": 79818.7,
-      "position_value_usd": 2180829.84768,
+      "position_value_usd": 2236327.90656,
       "leverage": 10,
-      "unrealized_pnl": -768429.497411,
-      "liquidation_price": 27031.5523793965
+      "unrealized_pnl": -712931.438531,
+      "liquidation_price": 24268.5591583348
     }
   ],
-  "timestamp_ms": 1796050753929
+  "timestamp_ms": 1796103706566
 }

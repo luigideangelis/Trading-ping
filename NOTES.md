@@ -2,6 +2,35 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-01
+
+### 05:41 UTC — Position poll (Job B)
+- 23 signals
+- NEW SHORT BCH x10 (0x2fcb6898...)
+- NEW SHORT 0G x3 (0x2fcb6898...)
+- NEW SHORT FIL x5 (0x2fcb6898...)
+- NEW SHORT MET x3 (0x2fcb6898...)
+- NEW SHORT UNI x10 (0x2fcb6898...)
+- NEW SHORT AVNT x5 (0x2fcb6898...)
+- NEW SHORT WLD x10 (0x2fcb6898...)
+- NEW SHORT STRK x5 (0x2fcb6898...)
+- NEW SHORT ANIME x3 (0x2fcb6898...)
+- NEW SHORT ZEN x5 (0x2fcb6898...)
+- NEW SHORT ORDI x3 (0x2fcb6898...)
+- NEW SHORT FOGO x3 (0x2fcb6898...)
+- NEW SHORT MELANIA x3 (0x2fcb6898...)
+- NEW SHORT STBL x3 (0x2fcb6898...)
+- NEW SHORT TNSR x3 (0x2fcb6898...)
+- NEW SHORT VIRTUAL x5 (0x2fcb6898...)
+- NEW SHORT CHIP x3 (0x2fcb6898...)
+- NEW SHORT TRUMP x10 (0x2fcb6898...)
+- NEW SHORT ICP x5 (0x2fcb6898...)
+- NEW SHORT BERA x5 (0x2fcb6898...)
+- NEW SHORT ZRO x5 (0x2fcb6898...)
+- CLOSED SHORT MET x3 (0xefba0f56...) — trader no longer on shortlist
+- CLOSED LONG BTC x20 (0xfce053a5...) — trader no longer on shortlist
+- Portfolio equity: $18,109.63 (+81.10%)
+
 ## 2026-11-30
 
 ### 22:26 UTC — Daily refresh (Job A)
