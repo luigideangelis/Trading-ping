@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-02
 
+### 06:50 UTC — Daily refresh (Job A)
+- Leaderboard: 47368 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x558072bed86151b5f992144785e4c4f8059f9c55
+-   +0x484bc1608211d0604bf70bae72792a56884562f8
+-   +0xc435249d0e837efa5eb431ad74c9fa8889f2c905
+-   +0x4ba3979955f52158c0e4e3378b18985475182ce2
+-   -0xbfc79c444c41a74516bf31237ebf586a231480b4
+-   -0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797
+-   -0x2fcb6898d5a0623de19c3691904927685014c4d8
+-   -0x45d26f28196d226497130c4bac709d808fed4029
+- #1 0xa0f2e2f7... acc=$2,366,664 month=$541,470 edge=952bps
+- #2 0x558072be... acc=$12,099,680 month=$50,760 edge=78bps
+- #3 0x484bc160... acc=$47,501,636 month=$13,173,560 edge=4298bps
+- #4 0xc435249d... acc=$1,015,199 month=$2,193,420 edge=4251bps
+- #5 0x4ba39799... acc=$23,697,466 month=$11,338,290 edge=2216bps
+- Current positions across the shortlist:
+-   0xa0f2e2f7... 1 positions: SHORT LIT x2
+-   0x558072be... 1 positions: SHORT AVAX x10
+-   0x484bc160... 2 positions: SHORT BTC x5, LONG FET x5
+-   0xc435249d... 20 positions: SHORT BTC x20, SHORT ETH x20, LONG WLD x10, SHORT ZRO x5, SHORT PENDLE x5, SHORT NEAR x10, SHORT HBAR x5, SHORT GRASS x3, SHORT HYPE x10, SHORT VVV x3, LONG INIT x3, SHORT XPL x10, SHORT WLFI x5, LONG ZEC x10, SHORT MON x5, SHORT XMR x5, SHORT CHIP x3, SHORT GRAM x5, SHORT CASHCAT x3, SHORT USELESS x3
+-   0x4ba39799... no open positions
+
 ### 01:33 UTC — Position poll (Job B)
 - 7 signals
 - CLOSED SHORT XMR x5 (0xa20fb0c9...) — trader no longer on shortlist
