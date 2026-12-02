@@ -2,6 +2,19 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-02
+
+### 01:33 UTC — Position poll (Job B)
+- 7 signals
+- CLOSED SHORT XMR x5 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED SHORT TRUMP x10 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED LONG HYPE x10 (0x47f5a639...) — trader no longer on shortlist
+- CLOSED SHORT AERO x3 (0xc435249d...) — trader no longer on shortlist
+- CLOSED SHORT ENA x10 (0xba5d9cc8...) — trader no longer on shortlist
+- CLOSED SHORT SOL x20 (0xba5d9cc8...) — trader no longer on shortlist
+- CLOSED LONG WLFI x5 (0x5bc43f38...) — trader no longer on shortlist
+- Portfolio equity: $18,869.52 (+88.70%)
+
 ## 2026-12-01
 
 ### 05:41 UTC — Position poll (Job B)
