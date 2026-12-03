@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-03
 
+### 11:26 UTC — Daily refresh (Job A)
+- Leaderboard: 47091 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1
+-   +0xd47587702a91731dc1089b5db0932cf820151a91
+-   +0xbfc79c444c41a74516bf31237ebf586a231480b4
+-   +0x519c721de735f7c9e6146d167852e60d60496a47
+-   -0x558072bed86151b5f992144785e4c4f8059f9c55
+-   -0x484bc1608211d0604bf70bae72792a56884562f8
+-   -0xc435249d0e837efa5eb431ad74c9fa8889f2c905
+-   -0x4ba3979955f52158c0e4e3378b18985475182ce2
+- #1 0xa0f2e2f7... acc=$2,601,104 month=$710,685 edge=1249bps
+- #2 0xbe195419... acc=$14,260,071 month=$4,041,795 edge=7784bps
+- #3 0xd4758770... acc=$14,445,166 month=$12,385,026 edge=19964bps
+- #4 0xbfc79c44... acc=$3,880,846 month=$5,704,037 edge=3711bps
+- #5 0x519c721d... acc=$25,497,503 month=$4,004,938 edge=285bps
+- Current positions across the shortlist:
+-   0xa0f2e2f7... 1 positions: SHORT LIT x2
+-   0xbe195419... 6 positions: SHORT WLD x3, SHORT HYPE x3, SHORT FARTCOIN x10, SHORT WLFI x3, SHORT MEGA x3, SHORT LIT x3
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0xbfc79c44... 9 positions: SHORT BTC x40, SHORT SOL x20, SHORT XRP x20, SHORT NEAR x10, SHORT STRK x5, SHORT GRASS x3, SHORT VVV x3, SHORT PUMP x10, SHORT ZEC x10
+-   0x519c721d... 1 positions: SHORT BTC x20
+
 ### 00:00 UTC — Position poll (Job B)
 - 14 signals
 - NEW SHORT AVAX x10 (0x558072be...)
