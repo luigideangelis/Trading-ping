@@ -2,6 +2,26 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-03
+
+### 00:00 UTC — Position poll (Job B)
+- 14 signals
+- NEW SHORT AVAX x10 (0x558072be...)
+- NEW SHORT SOL x20 (0x558072be...)
+- NEW SHORT ZEC x10 (0x558072be...)
+- NEW SHORT BTC x20 (0x558072be...)
+- NEW LONG FET x5 (0x484bc160...)
+- NEW SHORT BTC x5 (0x484bc160...)
+- CLOSED LONG INIT x3 (0xc435249d...)
+- CLOSED SHORT NEAR x10 (0xc435249d...)
+- CLOSED SHORT XPL x10 (0xc435249d...)
+- CLOSED LONG WLD x10 (0xc435249d...)
+- CLOSED SHORT WLFI x5 (0xc435249d...)
+- CLOSED SHORT GRAM x5 (0xc435249d...)
+- CLOSED SHORT CHIP x3 (0xbe195419...) — trader no longer on shortlist
+- CLOSED SHORT HYPE x3 (0xfce053a5...) — trader no longer on shortlist
+- Portfolio equity: $19,193.38 (+91.93%)
+
 ## 2026-12-02
 
 ### 06:50 UTC — Daily refresh (Job A)
