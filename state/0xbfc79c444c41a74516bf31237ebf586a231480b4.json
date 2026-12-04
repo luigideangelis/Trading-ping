@@ -1,96 +1,86 @@
 {
-  "account_value": 773638.871597,
+  "account_value": 878505.719109,
   "positions": [
     {
-      "coin": "BTC",
+      "coin": "PUMP",
       "side": "SHORT",
-      "size": 80.58647,
-      "entry_price": 75642.5,
-      "position_value_usd": 4234214.599975,
-      "leverage": 40,
-      "unrealized_pnl": 1861547.996205,
-      "liquidation_price": 85211.6151335498
-    },
-    {
-      "coin": "SOL",
-      "side": "SHORT",
-      "size": 20000.0,
-      "entry_price": 85.9767,
-      "position_value_usd": 1329980.0,
-      "leverage": 20,
-      "unrealized_pnl": 389554.495397,
-      "liquidation_price": 196.5281353644
-    },
-    {
-      "coin": "XRP",
-      "side": "SHORT",
-      "size": 800000.0,
-      "entry_price": 1.479318,
-      "position_value_usd": 664968.0,
-      "leverage": 20,
-      "unrealized_pnl": 518486.650153,
-      "liquidation_price": 4.0819383841
-    },
-    {
-      "coin": "NEAR",
-      "side": "SHORT",
-      "size": 531000.0,
-      "entry_price": 2.00602,
-      "position_value_usd": 1770778.8,
+      "size": 126000000.0,
+      "entry_price": 0.00318,
+      "position_value_usd": 304290.0,
       "leverage": 10,
-      "unrealized_pnl": -705579.407874,
-      "liquidation_price": 8.1157116222
-    },
-    {
-      "coin": "STRK",
-      "side": "SHORT",
-      "size": 563.4,
-      "entry_price": 0.11886,
-      "position_value_usd": 19.628856,
-      "leverage": 5,
-      "unrealized_pnl": 47.336936,
-      "liquidation_price": 4301.1889933053
+      "unrealized_pnl": 96408.527829,
+      "liquidation_price": 0.027457514
     },
     {
       "coin": "GRASS",
       "side": "SHORT",
       "size": 300000.0,
       "entry_price": 0.34164,
-      "position_value_usd": 92706.0,
+      "position_value_usd": 84477.0,
       "leverage": 3,
-      "unrealized_pnl": 9787.983574,
-      "liquidation_price": 7.9250122142
+      "unrealized_pnl": 18016.983574,
+      "liquidation_price": 9.7476603077
     },
     {
       "coin": "VVV",
       "side": "SHORT",
       "size": 6100.0,
       "entry_price": 17.1554,
-      "position_value_usd": 141493.16,
+      "position_value_usd": 137024.3,
       "leverage": 3,
-      "unrealized_pnl": -36844.963907,
-      "liquidation_price": 397.7525941409
-    },
-    {
-      "coin": "PUMP",
-      "side": "SHORT",
-      "size": 126000000.0,
-      "entry_price": 0.00318,
-      "position_value_usd": 332892.0,
-      "leverage": 10,
-      "unrealized_pnl": 67806.527829,
-      "liquidation_price": 0.0227901276
+      "unrealized_pnl": -32376.103907,
+      "liquidation_price": 488.0074413618
     },
     {
       "coin": "ZEC",
       "side": "SHORT",
       "size": 1075.0,
       "entry_price": 558.0869,
-      "position_value_usd": 1007076.125,
+      "position_value_usd": 1019078.5,
       "leverage": 10,
-      "unrealized_pnl": -407132.627994,
-      "liquidation_price": 3298.3629733953
+      "unrealized_pnl": -419135.002994,
+      "liquidation_price": 3883.1955992842
+    },
+    {
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 74.43264,
+      "entry_price": 75642.5,
+      "position_value_usd": 3583038.42432,
+      "leverage": 40,
+      "unrealized_pnl": 2047233.0449,
+      "liquidation_price": 92100.189635589
+    },
+    {
+      "coin": "XRP",
+      "side": "SHORT",
+      "size": 800000.0,
+      "entry_price": 1.479318,
+      "position_value_usd": 614760.0,
+      "leverage": 20,
+      "unrealized_pnl": 568694.650153,
+      "liquidation_price": 4.808845863
+    },
+    {
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 20000.0,
+      "entry_price": 85.9767,
+      "position_value_usd": 1218740.0,
+      "leverage": 20,
+      "unrealized_pnl": 500794.495397,
+      "liquidation_price": 222.5528345216
+    },
+    {
+      "coin": "NEAR",
+      "side": "SHORT",
+      "size": 531000.0,
+      "entry_price": 2.00602,
+      "position_value_usd": 1683960.3,
+      "leverage": 10,
+      "unrealized_pnl": -618760.907874,
+      "liquidation_price": 9.1135914675
     }
   ],
-  "timestamp_ms": 1796391603214
+  "timestamp_ms": 1796421079553
 }

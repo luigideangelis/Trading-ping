@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-04
 
+### 21:51 UTC — Position poll (Job B)
+- 2 signals
+- NEW SHORT BTC x20 (0x8505b64e...)
+- CLOSED SHORT STRK x5 (0xbfc79c44...) — trader no longer on shortlist
+- Portfolio equity: $21,572.79 (+115.73%)
+
 ### 17:53 UTC — Daily refresh (Job A)
 - Leaderboard: 47325 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped
