@@ -11199,5 +11199,19 @@
     "leverage": 20,
     "unrealized_pnl": 985.285,
     "liquidation_price": 1856970.8103928114
+  },
+  {
+    "ts": "2026-12-04T13:40:02.733514+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "CAKE",
+    "side": "SHORT",
+    "size": 4634.3,
+    "entry_price": 1.71425,
+    "position_value_usd": 6722.97901,
+    "leverage": 3,
+    "unrealized_pnl": 1221.402099,
+    "liquidation_price": 191.2992841716
   }
 ]
