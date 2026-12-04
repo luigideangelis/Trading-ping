@@ -4,6 +4,25 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-04
 
+### 17:53 UTC — Daily refresh (Job A)
+- Leaderboard: 47325 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+-   +0x71038a3e5fd46ba4ca5edc81339a4d1e9e493104
+-   +0x8505b64e66e1efd7129eb9b364b2c73abdd01821
+-   -0xbfc79c444c41a74516bf31237ebf586a231480b4
+-   -0x519c721de735f7c9e6146d167852e60d60496a47
+- #1 0x71038a3e... acc=$5,102,898 month=$1,857,574 edge=1969bps
+- #2 0xa0f2e2f7... acc=$2,597,880 month=$848,503 edge=1491bps
+- #3 0x8505b64e... acc=$680,852 month=$269,092 edge=262bps
+- #4 0xbe195419... acc=$14,247,850 month=$4,535,504 edge=8735bps
+- #5 0xd4758770... acc=$10,855,305 month=$13,754,622 edge=22172bps
+- Current positions across the shortlist:
+-   0x71038a3e... 2 positions: SHORT BTC x20, SHORT HYPE x10
+-   0xa0f2e2f7... 1 positions: SHORT LIT x2
+-   0x8505b64e... 1 positions: SHORT BTC x20
+-   0xbe195419... 6 positions: SHORT WLD x3, SHORT HYPE x3, SHORT FARTCOIN x10, SHORT WLFI x3, SHORT MEGA x3, SHORT LIT x3
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+
 ### 13:40 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT CAKE x3 (0x47f5a639...) — trader no longer on shortlist
