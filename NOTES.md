@@ -2,6 +2,24 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-04
+
+### 01:49 UTC — Position poll (Job B)
+- 12 signals
+- NEW SHORT BTC x20 (0x519c721d...)
+- CLOSED SHORT GRAM x5 (0x47f5a639...) — trader no longer on shortlist
+- CLOSED SHORT XMR x5 (0xba5d9cc8...) — trader no longer on shortlist
+- CLOSED SHORT XMR x5 (0xf6f371fb...) — trader no longer on shortlist
+- CLOSED SHORT AERO x3 (0xf6f371fb...) — trader no longer on shortlist
+- CLOSED SHORT UNI x10 (0xf818fa41...) — trader no longer on shortlist
+- CLOSED SHORT UNI x10 (0x2de37388...) — trader no longer on shortlist
+- CLOSED SHORT ONDO x10 (0x2de37388...) — trader no longer on shortlist
+- CLOSED SHORT AVAX x10 (0x558072be...) — trader no longer on shortlist
+- CLOSED SHORT SOL x20 (0x558072be...) — trader no longer on shortlist
+- CLOSED SHORT ZEC x10 (0x558072be...) — trader no longer on shortlist
+- CLOSED SHORT BTC x20 (0x558072be...) — trader no longer on shortlist
+- Portfolio equity: $19,892.50 (+98.92%)
+
 ## 2026-12-03
 
 ### 11:26 UTC — Daily refresh (Job A)
