@@ -1,34 +1,34 @@
 {
-  "account_value": 1187238.870571,
+  "account_value": 920248.13904,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 98.15342,
       "entry_price": 61047.9,
-      "position_value_usd": 4073661.39026,
+      "position_value_usd": 4300101.3302,
       "leverage": 40,
-      "unrealized_pnl": 1918401.342938,
-      "liquidation_price": 55976.3803390274
+      "unrealized_pnl": 1691961.402998,
+      "liquidation_price": 55850.5535019174
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1317.6252,
       "entry_price": 1938.16,
-      "position_value_usd": 1683938.181852,
+      "position_value_usd": 1765222.48044,
       "leverage": 25,
-      "unrealized_pnl": 869831.229794,
-      "liquidation_price": 2348.2431014838
+      "unrealized_pnl": 788546.931206,
+      "liquidation_price": 2230.0378903949
     },
     {
       "coin": "HYPE",
       "side": "LONG",
-      "size": 23266.76,
+      "size": 20122.79,
       "entry_price": 79.5107,
-      "position_value_usd": 1288978.504,
+      "position_value_usd": 1213685.95606,
       "leverage": 10,
-      "unrealized_pnl": -560978.865973,
+      "unrealized_pnl": -386292.02386,
       "liquidation_price": 0.0
     },
     {
@@ -36,21 +36,21 @@
       "side": "SHORT",
       "size": 15376.92,
       "entry_price": 89.4566,
-      "position_value_usd": 831061.01832,
+      "position_value_usd": 881374.30056,
       "leverage": 20,
-      "unrealized_pnl": 544506.527304,
-      "liquidation_price": 145.3053188586
+      "unrealized_pnl": 494193.245064,
+      "liquidation_price": 133.2375630549
     },
     {
       "coin": "XRP",
       "side": "LONG",
       "size": 12873.0,
       "entry_price": 1.501292,
-      "position_value_usd": 9165.859206,
+      "position_value_usd": 9556.9152,
       "leverage": 20,
-      "unrealized_pnl": -10160.283843,
+      "unrealized_pnl": -9769.227849,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796475706382
+  "timestamp_ms": 1796507174952
 }

@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-05
 
+### 21:46 UTC — Position poll (Job B)
+- 1 signals
+- NEW SHORT ETH x20 (0x08bf75d1...)
+- Portfolio equity: $22,755.40 (+127.55%)
+
 ### 17:54 UTC — Daily refresh (Job A)
 - Leaderboard: 47281 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
