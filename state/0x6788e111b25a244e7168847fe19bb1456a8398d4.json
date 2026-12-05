@@ -1,36 +1,26 @@
 {
-  "account_value": 185097.2,
+  "account_value": 220009.002003,
   "positions": [
     {
       "coin": "WLFI",
       "side": "LONG",
       "size": 20500000.0,
       "entry_price": 0.03228,
-      "position_value_usd": 189133.0,
+      "position_value_usd": 162975.0,
       "leverage": 5,
-      "unrealized_pnl": -472625.472106,
+      "unrealized_pnl": -498783.472106,
       "liquidation_price": 0.0
-    },
-    {
-      "coin": "ZRO",
-      "side": "SHORT",
-      "size": 100000.0,
-      "entry_price": 0.97761,
-      "position_value_usd": 80930.0,
-      "leverage": 5,
-      "unrealized_pnl": 16831.067972,
-      "liquidation_price": 10.5145163642
     },
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 3500.0,
       "entry_price": 89.3533,
-      "position_value_usd": 217266.0,
+      "position_value_usd": 207172.0,
       "leverage": 10,
-      "unrealized_pnl": 95470.66345,
-      "liquidation_price": 352.5722721271
+      "unrealized_pnl": 105564.66345,
+      "liquidation_price": 362.5658350395
     }
   ],
-  "timestamp_ms": 1796421079331
+  "timestamp_ms": 1796441137180
 }
