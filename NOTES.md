@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-05
 
+### 17:54 UTC — Daily refresh (Job A)
+- Leaderboard: 47281 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x45d26f28196d226497130c4bac709d808fed4029
+-   +0x218a65e21eddeece7a9df38c6bbdd89f692b7da2
+-   +0x08bf75d17046412ae08c95b6106993f714487872
+-   +0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0
+-   -0x71038a3e5fd46ba4ca5edc81339a4d1e9e493104
+-   -0xa0f2e2f7b3ab58e3e52b74f08d94ae52778d46df
+-   -0x8505b64e66e1efd7129eb9b364b2c73abdd01821
+-   -0xbe19541903f64af97bcf8436f4d15bf3a56b8bd1
+- #1 0x45d26f28... acc=$53,965,626 month=$61,339,505 edge=56655bps
+- #2 0xd4758770... acc=$12,059,012 month=$16,953,564 edge=27329bps
+- #3 0x218a65e2... acc=$15,318,666 month=$35,702,538 edge=36804bps
+- #4 0x08bf75d1... acc=$2,051,540 month=$8,931,906 edge=14119bps
+- #5 0x3dc90837... acc=$35,962,479 month=$22,675,870 edge=10936bps
+- Current positions across the shortlist:
+-   0x45d26f28... 48 positions: SHORT BTC x20, SHORT ETH x20, SHORT ATOM x5, SHORT SOL x20, SHORT AVAX x10, SHORT BNB x10, SHORT OP x5, SHORT ARB x10, SHORT DOGE x10, SHORT kPEPE x10, SHORT CRV x10, SHORT LINK x10, SHORT STX x5, SHORT XRP x20, SHORT AAVE x10, SHORT TRX x10, SHORT kSHIB x10, SHORT UNI x10, SHORT SEI x5, SHORT ZRO x5, SHORT NEAR x10, SHORT FIL x5, SHORT kBONK x10, SHORT ONDO x10, SHORT TAO x5, SHORT kFLOKI x5, SHORT ETHFI x5, SHORT ENA x10, SHORT POL x5, SHORT MOODENG x3, SHORT GRASS x3, SHORT HYPE x10, SHORT VIRTUAL x5, SHORT PENGU x5, SHORT FARTCOIN x7, SHORT SPX x5, SHORT VVV x3, SHORT INIT x3, SHORT SYRUP x3, SHORT PUMP x3, SHORT XPL x5, SHORT ASTER x3, SHORT APEX x3, SHORT 2Z x3, SHORT ZEC x5, SHORT MON x5, SHORT CHIP x3, SHORT CASHCAT x3
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0x218a65e2... 2 positions: SHORT BTC x8, SHORT ETH x10
+-   0x08bf75d1... 1 positions: SHORT ETH x20
+-   0x3dc90837... 8 positions: SHORT BTC x20, SHORT ETH x20, SHORT SOL x20, SHORT AAVE x10, SHORT GRASS x3, SHORT HYPE x10, SHORT VVV x3, SHORT PUMP x10
+
 ### 03:25 UTC — Position poll (Job B)
 - 6 signals
 - CLOSED SHORT XPL x5 (0xf6f371fb...) — trader no longer on shortlist
