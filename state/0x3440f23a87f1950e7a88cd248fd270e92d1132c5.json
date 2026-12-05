@@ -1,56 +1,56 @@
 {
-  "account_value": 716493.041678,
+  "account_value": 1187238.870571,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 98.15342,
       "entry_price": 61047.9,
-      "position_value_usd": 4350454.03466,
+      "position_value_usd": 4073661.39026,
       "leverage": 40,
-      "unrealized_pnl": 1641608.698538,
-      "liquidation_price": 54902.4539592592
+      "unrealized_pnl": 1918401.342938,
+      "liquidation_price": 55976.3803390274
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 1317.6252,
       "entry_price": 1938.16,
-      "position_value_usd": 1832026.07808,
+      "position_value_usd": 1683938.181852,
       "leverage": 25,
-      "unrealized_pnl": 721743.333566,
-      "liquidation_price": 2172.6969864397
+      "unrealized_pnl": 869831.229794,
+      "liquidation_price": 2348.2431014838
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 23266.76,
       "entry_price": 79.5107,
-      "position_value_usd": 1377741.1934,
+      "position_value_usd": 1288978.504,
       "leverage": 10,
-      "unrealized_pnl": -472216.176573,
-      "liquidation_price": 11.6481704076
+      "unrealized_pnl": -560978.865973,
+      "liquidation_price": 0.0
     },
     {
       "coin": "SOL",
       "side": "SHORT",
-      "size": 15476.92,
+      "size": 15376.92,
       "entry_price": 89.4566,
-      "position_value_usd": 879212.87136,
+      "position_value_usd": 831061.01832,
       "leverage": 20,
-      "unrealized_pnl": 505300.337935,
-      "liquidation_price": 123.0838518022
+      "unrealized_pnl": 544506.527304,
+      "liquidation_price": 145.3053188586
     },
     {
       "coin": "XRP",
       "side": "LONG",
-      "size": 52873.0,
+      "size": 12873.0,
       "entry_price": 1.501292,
-      "position_value_usd": 38432.32624,
+      "position_value_usd": 9165.859206,
       "leverage": 20,
-      "unrealized_pnl": -40945.531413,
+      "unrealized_pnl": -10160.283843,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796441139407
+  "timestamp_ms": 1796475706382
 }
