@@ -1,36 +1,36 @@
 {
-  "account_value": 333405.119738,
+  "account_value": 288063.242523,
   "positions": [
     {
       "coin": "SOL",
       "side": "SHORT",
-      "size": 45067.91,
+      "size": 32687.09,
       "entry_price": 87.5378,
-      "position_value_usd": 2581174.40943,
+      "position_value_usd": 1925269.601,
       "leverage": 20,
-      "unrealized_pnl": 1363975.731502,
-      "liquidation_price": 66.6767376067
+      "unrealized_pnl": 936089.572694,
+      "liquidation_price": 70.7027170568
     },
     {
       "coin": "AVAX",
       "side": "SHORT",
       "size": 5899.0,
       "entry_price": 8.8051,
-      "position_value_usd": 31784.9918,
+      "position_value_usd": 32058.1155,
       "leverage": 10,
-      "unrealized_pnl": 20156.634437,
-      "liquidation_price": 75.521470389
+      "unrealized_pnl": 19883.510737,
+      "liquidation_price": 69.2776673724
     },
     {
       "coin": "ETH",
       "side": "SHORT",
-      "size": 172.8529,
+      "size": 5.6039,
       "entry_price": 2005.74,
-      "position_value_usd": 231519.17426,
+      "position_value_usd": 7665.01442,
       "leverage": 25,
-      "unrealized_pnl": 115179.845969,
-      "liquidation_price": 3803.2538574537
+      "unrealized_pnl": 3574.985829,
+      "liquidation_price": 70549.554468894
     }
   ],
-  "timestamp_ms": 1796507172611
+  "timestamp_ms": 1796526112285
 }
