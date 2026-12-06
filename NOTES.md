@@ -2,6 +2,33 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-06
+
+### 17:49 UTC — Daily refresh (Job A)
+- Leaderboard: 47606 traders fetched, 5 shortlisted
+- Shortlist change: +5 new, -5 dropped
+-   +0x88560b720239179d7f3f9e49ca934a4861593d7f
+-   +0x14142a8e6538b9eeaa6687f6f7439180c379b062
+-   +0xa98143608a6846453c88f29506d64a8b85532e65
+-   +0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   +0x6041f881358c71d64bc9253c9ba0391df69f7d98
+-   -0x45d26f28196d226497130c4bac709d808fed4029
+-   -0xd47587702a91731dc1089b5db0932cf820151a91
+-   -0x218a65e21eddeece7a9df38c6bbdd89f692b7da2
+-   -0x08bf75d17046412ae08c95b6106993f714487872
+-   -0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0
+- #1 0x88560b72... acc=$32,206,602 month=$8,545,899 edge=16389bps
+- #2 0x14142a8e... acc=$1,717,632 month=$545,647 edge=420bps
+- #3 0xa9814360... acc=$8,413,389 month=$1,348,396 edge=2288bps
+- #4 0x03ef8f73... acc=$12,011,665 month=$2,136,792 edge=2760bps
+- #5 0x6041f881... acc=$2,257,980 month=$713,656 edge=1176bps
+- Current positions across the shortlist:
+-   0x88560b72... no open positions
+-   0x14142a8e... no open positions
+-   0xa9814360... 5 positions: SHORT SOL x20, SHORT ZRO x5, LONG NEAR x10, SHORT HYPE x10, SHORT MON x5
+-   0x03ef8f73... 2 positions: LONG BTC x40, SHORT HYPE x10
+-   0x6041f881... 1 positions: SHORT BTC x15
+
 ## 2026-12-05
 
 ### 21:46 UTC — Position poll (Job B)
