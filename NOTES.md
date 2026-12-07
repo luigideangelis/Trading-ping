@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-07
 
+### 14:49 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT HYPE x10 (0x2de37388...) — trader no longer on shortlist
+- Portfolio equity: $22,171.86 (+121.72%)
+
 ### 03:04 UTC — Position poll (Job B)
 - 3 signals
 - CLOSED SHORT FARTCOIN x10 (0x2de37388...) — trader no longer on shortlist

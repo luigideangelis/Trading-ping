@@ -11498,5 +11498,19 @@
     "leverage": 10,
     "unrealized_pnl": 43518.548,
     "liquidation_price": 18675.7763333651
+  },
+  {
+    "ts": "2026-12-07T14:49:25.817554+00:00",
+    "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 2500.0,
+    "entry_price": 91.1664,
+    "position_value_usd": 155670.0,
+    "leverage": 10,
+    "unrealized_pnl": 72246.2,
+    "liquidation_price": 316.844083571
   }
 ]
