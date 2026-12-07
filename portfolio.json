@@ -1,5 +1,5 @@
 {
-  "cash": 716.1024672967233,
+  "cash": 863.9515009991069,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -2330,18 +2330,6 @@
       "opened_at": "2026-11-07T15:00:27.619945+00:00",
       "signal_ts": "2026-11-07T15:00:21.233927+00:00"
     },
-    "0x2de373887b9742162c9a5885ddb5debea8e4486d:FARTCOIN:SHORT": {
-      "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
-      "coin": "FARTCOIN",
-      "side": "SHORT",
-      "size": 368.87022588203837,
-      "entry_price": 0.115712115,
-      "leverage": 3,
-      "notional": 42.6827539973384,
-      "margin": 14.227584665779467,
-      "opened_at": "2026-11-07T16:00:26.241909+00:00",
-      "signal_ts": "2026-11-07T16:00:20.537820+00:00"
-    },
     "0x2de373887b9742162c9a5885ddb5debea8e4486d:SOL:SHORT": {
       "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
       "coin": "SOL",
@@ -2388,18 +2376,6 @@
       "notional": 33.027101403142375,
       "margin": 11.009033801047458,
       "opened_at": "2026-11-07T16:00:26.241928+00:00",
-      "signal_ts": "2026-11-07T16:00:20.537820+00:00"
-    },
-    "0x2de373887b9742162c9a5885ddb5debea8e4486d:ENA:SHORT": {
-      "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
-      "coin": "ENA",
-      "side": "SHORT",
-      "size": 198.47902158581348,
-      "entry_price": 0.15808092,
-      "leverage": 3,
-      "notional": 31.37574633298526,
-      "margin": 10.458582110995087,
-      "opened_at": "2026-11-07T16:00:26.241931+00:00",
       "signal_ts": "2026-11-07T16:00:20.537820+00:00"
     },
     "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2:BTC:SHORT": {
@@ -2844,18 +2820,6 @@
       "notional": 236.38504764931903,
       "margin": 78.79501588310634,
       "opened_at": "2026-11-16T15:00:38.733256+00:00",
-      "signal_ts": "2026-11-16T15:00:29.147693+00:00"
-    },
-    "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:ZEC:SHORT": {
-      "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
-      "coin": "ZEC",
-      "side": "SHORT",
-      "size": 0.25813056489107955,
-      "entry_price": 869.9697975,
-      "leverage": 3,
-      "notional": 224.5657952668531,
-      "margin": 74.85526508895103,
-      "opened_at": "2026-11-16T15:00:38.733275+00:00",
       "signal_ts": "2026-11-16T15:00:29.147693+00:00"
     },
     "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:ASTER:LONG": {
@@ -23353,7 +23317,12 @@
       "ts": "2026-12-06T21:12:07.690139+00:00",
       "equity": 21671.22650492392,
       "cash": 716.1024672967233
+    },
+    {
+      "ts": "2026-12-07T03:04:25.676887+00:00",
+      "equity": 21596.8598588117,
+      "cash": 863.9515009991069
     }
   ],
-  "last_processed_signal_index": 865
+  "last_processed_signal_index": 868
 }

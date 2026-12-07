@@ -2,6 +2,15 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-07
+
+### 03:04 UTC — Position poll (Job B)
+- 3 signals
+- CLOSED SHORT FARTCOIN x10 (0x2de37388...) — trader no longer on shortlist
+- CLOSED SHORT ENA x10 (0x2de37388...) — trader no longer on shortlist
+- CLOSED SHORT ZEC x10 (0x4a96036f...) — trader no longer on shortlist
+- Portfolio equity: $21,596.86 (+115.97%)
+
 ## 2026-12-06
 
 ### 21:12 UTC — Position poll (Job B)

@@ -11456,5 +11456,47 @@
     "leverage": 10,
     "unrealized_pnl": 378021.994125,
     "liquidation_price": 263.387644292
+  },
+  {
+    "ts": "2026-12-07T03:04:17.649295+00:00",
+    "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "FARTCOIN",
+    "side": "SHORT",
+    "size": 110633.0,
+    "entry_price": 0.14406,
+    "position_value_usd": 6651.25596,
+    "leverage": 10,
+    "unrealized_pnl": 9286.56439,
+    "liquidation_price": 5.8756957284
+  },
+  {
+    "ts": "2026-12-07T03:04:17.649295+00:00",
+    "trader": "0x2de373887b9742162c9a5885ddb5debea8e4486d",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ENA",
+    "side": "SHORT",
+    "size": 644757.0,
+    "entry_price": 0.155655,
+    "position_value_usd": 59768.9739,
+    "leverage": 10,
+    "unrealized_pnl": 40591.213038,
+    "liquidation_price": 1.0905869397
+  },
+  {
+    "ts": "2026-12-07T03:04:17.649295+00:00",
+    "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 90.0,
+    "entry_price": 1319.5694,
+    "position_value_usd": 75242.7,
+    "leverage": 10,
+    "unrealized_pnl": 43518.548,
+    "liquidation_price": 18675.7763333651
   }
 ]
