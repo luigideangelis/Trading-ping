@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-08
 
+### 21:18 UTC — Daily refresh (Job A)
+- Leaderboard: 47621 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0xb947763b6e64b4441b02562a63fda94f6b805162
+-   +0xd7b19f8aaf5c9619bd5141945a73d2ca74984451
+-   +0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9
+-   -0xd47587702a91731dc1089b5db0932cf820151a91
+-   -0x45d26f28196d226497130c4bac709d808fed4029
+-   -0x14142a8e6538b9eeaa6687f6f7439180c379b062
+- #1 0xb947763b... acc=$394,622 month=$166,970 edge=134bps
+- #2 0xd7b19f8a... acc=$9,303,212 month=$3,922,200 edge=4289bps
+- #3 0x88560b72... acc=$32,205,959 month=$9,808,075 edge=18809bps
+- #4 0x08bf75d1... acc=$2,074,928 month=$6,504,196 edge=10243bps
+- #5 0x8e096995... acc=$3,788,546 month=$5,542,005 edge=1396bps
+- Current positions across the shortlist:
+-   0xb947763b... 4 positions: SHORT BTC x40, SHORT XRP x20, LONG BERA x5, LONG XMR x5
+-   0xd7b19f8a... no open positions
+-   0x88560b72... no open positions
+-   0x08bf75d1... 1 positions: SHORT ETH x20
+-   0x8e096995... 2 positions: SHORT BTC x20, SHORT ETH x20
+
 ### 16:20 UTC — Position poll (Job B)
 - 2 signals
 - CLOSED SHORT STRK x5 (0x5bc43f38...) — trader no longer on shortlist
