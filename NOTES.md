@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-08
 
+### 16:20 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT STRK x5 (0x5bc43f38...) — trader no longer on shortlist
+- CLOSED SHORT ZRO x5 (0x5bc43f38...) — trader no longer on shortlist
+- Portfolio equity: $22,361.63 (+123.62%)
+
 ### 04:03 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT HYPE x10 (0x781e95fd...) — trader no longer on shortlist
