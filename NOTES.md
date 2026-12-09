@@ -4,6 +4,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-09
 
+### 16:04 UTC — Position poll (Job B)
+- 4 signals
+- NEW LONG BCH x4 (0xb947763b...)
+- CLOSED SHORT XRP x20 (0xb947763b...)
+- CLOSED LONG SOL x20 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED LONG BTC x40 (0x03ef8f73...) — trader no longer on shortlist
+- Portfolio equity: $21,233.84 (+112.34%)
+
 ### 02:19 UTC — Position poll (Job B)
 - 7 signals
 - NEW LONG XMR x5 (0xb947763b...)
