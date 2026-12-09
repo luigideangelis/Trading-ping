@@ -2,6 +2,19 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-09
+
+### 02:19 UTC — Position poll (Job B)
+- 7 signals
+- NEW LONG XMR x5 (0xb947763b...)
+- NEW SHORT XRP x20 (0xb947763b...)
+- NEW LONG BERA x5 (0xb947763b...)
+- NEW SHORT BTC x40 (0xb947763b...)
+- NEW SHORT ETH x20 (0x8e096995...)
+- NEW SHORT BTC x20 (0x8e096995...)
+- CLOSED SHORT ENA x9 (0x5ccaf678...) — trader no longer on shortlist
+- Portfolio equity: $22,273.09 (+122.73%)
+
 ## 2026-12-08
 
 ### 21:18 UTC — Daily refresh (Job A)

@@ -1,5 +1,5 @@
 {
-  "cash": 910.0005082869218,
+  "cash": 692.6660752738698,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -3074,18 +3074,6 @@
       "opened_at": "2026-11-19T15:00:39.156865+00:00",
       "signal_ts": "2026-11-19T15:00:30.185279+00:00"
     },
-    "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:ENA:SHORT": {
-      "trader": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
-      "coin": "ENA",
-      "side": "SHORT",
-      "size": 590.3299515543323,
-      "entry_price": 0.11027983250000001,
-      "leverage": 3,
-      "notional": 65.10148817714489,
-      "margin": 21.700496059048294,
-      "opened_at": "2026-11-19T15:00:39.156867+00:00",
-      "signal_ts": "2026-11-19T15:00:30.185279+00:00"
-    },
     "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45:ARB:SHORT": {
       "trader": "0x5ccaf678b74464fac20f6cae8cbaa9b402010c45",
       "coin": "ARB",
@@ -5077,6 +5065,78 @@
       "margin": 34.96354444154944,
       "opened_at": "2026-12-06T21:12:07.682269+00:00",
       "signal_ts": "2026-12-06T21:11:59.215321+00:00"
+    },
+    "0xb947763b6e64b4441b02562a63fda94f6b805162:XMR:LONG": {
+      "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+      "coin": "XMR",
+      "side": "LONG",
+      "size": 0.39691577782818444,
+      "entry_price": 343.901865,
+      "leverage": 3,
+      "notional": 136.50007624303828,
+      "margin": 45.50002541434609,
+      "opened_at": "2026-12-09T02:19:25.926459+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
+    },
+    "0xb947763b6e64b4441b02562a63fda94f6b805162:XRP:SHORT": {
+      "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+      "coin": "XRP",
+      "side": "SHORT",
+      "size": 164.30576843702693,
+      "entry_price": 0.7892301875000001,
+      "leverage": 3,
+      "notional": 129.67507243088636,
+      "margin": 43.22502414362879,
+      "opened_at": "2026-12-09T02:19:25.926479+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
+    },
+    "0xb947763b6e64b4441b02562a63fda94f6b805162:BERA:LONG": {
+      "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+      "coin": "BERA",
+      "side": "LONG",
+      "size": 1937.2207981808663,
+      "entry_price": 0.06359178,
+      "leverage": 3,
+      "notional": 123.19131880934205,
+      "margin": 41.06377293644735,
+      "opened_at": "2026-12-09T02:19:25.926485+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
+    },
+    "0xb947763b6e64b4441b02562a63fda94f6b805162:BTC:SHORT": {
+      "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.002468410747602194,
+      "entry_price": 47411.782250000004,
+      "leverage": 3,
+      "notional": 117.03175286887495,
+      "margin": 39.01058428962498,
+      "opened_at": "2026-12-09T02:19:25.926489+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
+    },
+    "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9:ETH:SHORT": {
+      "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+      "coin": "ETH",
+      "side": "SHORT",
+      "size": 0.07796445285928835,
+      "entry_price": 1426.0366250000002,
+      "leverage": 3,
+      "notional": 111.18016522543118,
+      "margin": 37.06005507514373,
+      "opened_at": "2026-12-09T02:19:25.926493+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
+    },
+    "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9:BTC:SHORT": {
+      "trader": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.0022277406997109803,
+      "entry_price": 47411.782250000004,
+      "leverage": 3,
+      "notional": 105.62115696415964,
+      "margin": 35.20705232138655,
+      "opened_at": "2026-12-09T02:19:25.926496+00:00",
+      "signal_ts": "2026-12-09T02:19:14.301563+00:00"
     }
   },
   "equity_history": [
@@ -23289,7 +23349,12 @@
       "ts": "2026-12-08T16:20:10.538235+00:00",
       "equity": 22361.63047335461,
       "cash": 910.0005082869218
+    },
+    {
+      "ts": "2026-12-09T02:19:25.930410+00:00",
+      "equity": 22273.09070254055,
+      "cash": 692.6660752738698
     }
   ],
-  "last_processed_signal_index": 872
+  "last_processed_signal_index": 879
 }
