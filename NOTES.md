@@ -2,6 +2,29 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-10
+
+### 00:00 UTC — Daily refresh (Job A)
+- Leaderboard: 47935 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   +0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   +0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa
+-   -0xb947763b6e64b4441b02562a63fda94f6b805162
+-   -0x08bf75d17046412ae08c95b6106993f714487872
+-   -0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9
+- #1 0x88560b72... acc=$32,237,546 month=$6,482,050 edge=12431bps
+- #2 0x9a80d88c... acc=$23,043,368 month=$2,024,623 edge=1864bps
+- #3 0xd7b19f8a... acc=$9,308,389 month=$2,436,031 edge=3899bps
+- #4 0x803d77ff... acc=$2,869,979 month=$972,991 edge=363bps
+- #5 0x1bf629cd... acc=$1,448,145 month=$718,368 edge=1358bps
+- Current positions across the shortlist:
+-   0x88560b72... no open positions
+-   0x9a80d88c... no open positions
+-   0xd7b19f8a... no open positions
+-   0x803d77ff... 1 positions: SHORT WLFI x5
+-   0x1bf629cd... 2 positions: SHORT HYPE x10, SHORT ZEC x10
+
 ## 2026-12-09
 
 ### 16:04 UTC — Position poll (Job B)
