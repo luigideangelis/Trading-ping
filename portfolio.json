@@ -1,5 +1,5 @@
 {
-  "cash": 750.4734189009488,
+  "cash": 677.3022605581062,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -5113,6 +5113,30 @@
       "margin": 34.63330376369349,
       "opened_at": "2026-12-09T16:04:25.741731+00:00",
       "signal_ts": "2026-12-09T16:04:16.751247+00:00"
+    },
+    "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0:WLFI:SHORT": {
+      "trader": "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0",
+      "coin": "WLFI",
+      "side": "SHORT",
+      "size": 15125.883225677077,
+      "entry_price": 0.007442277000000001,
+      "leverage": 3,
+      "notional": 112.57101283514233,
+      "margin": 37.52367094504744,
+      "opened_at": "2026-12-10T06:35:28.045498+00:00",
+      "signal_ts": "2026-12-10T06:35:18.900646+00:00"
+    },
+    "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa:ZEC:SHORT": {
+      "trader": "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa",
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 0.13489152820659597,
+      "entry_price": 792.8034000000001,
+      "leverage": 3,
+      "notional": 106.94246219338521,
+      "margin": 35.64748739779507,
+      "opened_at": "2026-12-10T06:35:28.045511+00:00",
+      "signal_ts": "2026-12-10T06:35:18.900646+00:00"
     }
   },
   "equity_history": [
@@ -23335,7 +23359,12 @@
       "ts": "2026-12-09T16:04:25.753851+00:00",
       "equity": 21233.84289785339,
       "cash": 750.4734189009488
+    },
+    {
+      "ts": "2026-12-10T06:35:28.045667+00:00",
+      "equity": 21301.618769032382,
+      "cash": 677.3022605581062
     }
   ],
-  "last_processed_signal_index": 883
+  "last_processed_signal_index": 885
 }

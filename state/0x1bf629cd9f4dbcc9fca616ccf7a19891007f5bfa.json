@@ -1,16 +1,26 @@
 {
-  "account_value": 43957.016132,
+  "account_value": 73695.310181,
   "positions": [
     {
       "coin": "HYPE",
       "side": "SHORT",
       "size": 3700.0,
       "entry_price": 88.6772,
-      "position_value_usd": 236999.8,
+      "position_value_usd": 232892.8,
       "leverage": 10,
-      "unrealized_pnl": 91105.90056,
-      "liquidation_price": 319.9053630018
+      "unrealized_pnl": 95212.90056,
+      "liquidation_price": 316.1074251797
+    },
+    {
+      "coin": "ZEC",
+      "side": "SHORT",
+      "size": 500.0,
+      "entry_price": 798.3561,
+      "position_value_usd": 396675.0,
+      "leverage": 10,
+      "unrealized_pnl": 2503.0583,
+      "liquidation_price": 2666.7593463295
     }
   ],
-  "timestamp_ms": 1796832261824
+  "timestamp_ms": 1796884519540
 }

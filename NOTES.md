@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-10
 
+### 06:35 UTC — Position poll (Job B)
+- 2 signals
+- NEW SHORT WLFI x5 (0x803d77ff...)
+- NEW SHORT ZEC x10 (0x1bf629cd...)
+- Portfolio equity: $21,301.62 (+113.02%)
+
 ### 00:00 UTC — Daily refresh (Job A)
 - Leaderboard: 47935 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped

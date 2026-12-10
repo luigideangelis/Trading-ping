@@ -11700,5 +11700,31 @@
     "leverage": 40,
     "unrealized_pnl": 31802.023541,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-10T06:35:18.900646+00:00",
+    "trader": "0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0",
+    "type": "NEW",
+    "coin": "WLFI",
+    "side": "SHORT",
+    "size": 10000000.0,
+    "entry_price": 0.013805,
+    "position_value_usd": 74360.0,
+    "leverage": 5,
+    "unrealized_pnl": 63694.670816,
+    "liquidation_price": 0.1632192601
+  },
+  {
+    "ts": "2026-12-10T06:35:18.900646+00:00",
+    "trader": "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa",
+    "type": "NEW",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 500.0,
+    "entry_price": 798.3561,
+    "position_value_usd": 396675.0,
+    "leverage": 10,
+    "unrealized_pnl": 2503.0583,
+    "liquidation_price": 2666.7593463295
   }
 ]
