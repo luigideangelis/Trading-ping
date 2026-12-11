@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-11
 
+### 14:05 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT AAVE x10 (0x3dc90837...)
+- Portfolio equity: $22,595.79 (+125.96%)
+
 ### 02:32 UTC — Daily refresh (Job A)
 - Leaderboard: 47750 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
