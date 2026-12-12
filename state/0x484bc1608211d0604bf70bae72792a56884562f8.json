@@ -1,26 +1,26 @@
 {
-  "account_value": 109035.311447,
+  "account_value": 122760.551018,
   "positions": [
-    {
-      "coin": "FET",
-      "side": "LONG",
-      "size": 10558.0,
-      "entry_price": 0.188442,
-      "position_value_usd": 917.764708,
-      "leverage": 5,
-      "unrealized_pnl": -1071.816412,
-      "liquidation_price": 0.0
-    },
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 14.31005,
       "entry_price": 76875.0,
-      "position_value_usd": 665288.53455,
+      "position_value_usd": 681063.93367,
       "leverage": 5,
-      "unrealized_pnl": 434796.628239,
-      "liquidation_price": 114043.3990059218
+      "unrealized_pnl": 419021.229119,
+      "liquidation_price": 114050.0353744483
+    },
+    {
+      "coin": "FET",
+      "side": "LONG",
+      "size": 10558.0,
+      "entry_price": 0.188442,
+      "position_value_usd": 898.718076,
+      "leverage": 5,
+      "unrealized_pnl": -1090.863044,
+      "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1796997909193
+  "timestamp_ms": 1797060382996
 }
