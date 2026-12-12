@@ -11818,5 +11818,19 @@
     "leverage": 3,
     "unrealized_pnl": 21239.460711,
     "liquidation_price": 0.6394799346
+  },
+  {
+    "ts": "2026-12-12T23:47:17.206624+00:00",
+    "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "BCH",
+    "side": "LONG",
+    "size": 500.0,
+    "entry_price": 185.762,
+    "position_value_usd": 93190.0,
+    "leverage": 10,
+    "unrealized_pnl": 308.695847,
+    "liquidation_price": 0.0
   }
 ]
