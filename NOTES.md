@@ -2,6 +2,29 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-13
+
+### 01:06 UTC — Daily refresh (Job A)
+- Leaderboard: 47833 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x8cf051405995581de2cbbdc9a3e9951325607e18
+-   +0x5d2822d7cf7f3aeefa3b92826645b5838b75caca
+-   +0x23b4564f88b0173243fbc6282e62088dbeb53651
+-   -0x344fef6f7bbc591363a734ffc1282bf4236caf5d
+-   -0x015354106478dda69c4aae3c0cf801290b738052
+-   -0x484bc1608211d0604bf70bae72792a56884562f8
+- #1 0x8cf05140... acc=$994,304 month=$123,461 edge=102bps
+- #2 0x88560b72... acc=$32,245,793 month=$7,247,234 edge=14018bps
+- #3 0x4fe260d1... acc=$3,813,184 month=$1,099,466 edge=1566bps
+- #4 0x5d2822d7... acc=$21,371,908 month=$6,871,909 edge=948bps
+- #5 0x23b4564f... acc=$2,245,405 month=$287,482 edge=482bps
+- Current positions across the shortlist:
+-   0x8cf05140... 1 positions: SHORT HYPE x10
+-   0x88560b72... no open positions
+-   0x4fe260d1... 4 positions: LONG BTC x40, SHORT HYPE x10, SHORT VVV x3, SHORT ZEC x10
+-   0x5d2822d7... 1 positions: LONG BTC x20
+-   0x23b4564f... 2 positions: SHORT PURR x3, SHORT HYPE x10
+
 ## 2026-12-12
 
 ### 23:47 UTC — Position poll (Job B)
