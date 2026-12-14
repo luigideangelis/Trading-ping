@@ -1,5 +1,5 @@
 {
-  "cash": 682.5935025832633,
+  "cash": 543.5799297206452,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -2618,30 +2618,6 @@
       "opened_at": "2026-11-13T15:00:36.161656+00:00",
       "signal_ts": "2026-11-13T15:00:28.525533+00:00"
     },
-    "0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797:HYPE:SHORT": {
-      "trader": "0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797",
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 1.806218305810167,
-      "entry_price": 67.08194225,
-      "leverage": 3,
-      "notional": 121.16463208125046,
-      "margin": 40.38821069375015,
-      "opened_at": "2026-11-14T15:00:31.222601+00:00",
-      "signal_ts": "2026-11-14T15:00:22.214714+00:00"
-    },
-    "0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797:ETH:SHORT": {
-      "trader": "0xafd2fedf8615a073f1cd80884e91e1c4ef1ad797",
-      "coin": "ETH",
-      "side": "SHORT",
-      "size": 0.062118170645606485,
-      "entry_price": 1853.0230250000002,
-      "leverage": 3,
-      "notional": 115.10640047718795,
-      "margin": 38.36880015906265,
-      "opened_at": "2026-11-14T15:00:31.222763+00:00",
-      "signal_ts": "2026-11-14T15:00:22.214714+00:00"
-    },
     "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0:GRASS:SHORT": {
       "trader": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
       "coin": "GRASS",
@@ -5173,6 +5149,114 @@
       "margin": 27.876952758988512,
       "opened_at": "2026-12-13T12:13:28.753885+00:00",
       "signal_ts": "2026-12-13T12:13:16.628346+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZEC:LONG": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 0.14373799144528934,
+      "entry_price": 712.3309875,
+      "leverage": 3,
+      "notional": 102.38902538748951,
+      "margin": 34.12967512916317,
+      "opened_at": "2026-12-14T04:11:03.936877+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:PAXG:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "PAXG",
+      "side": "SHORT",
+      "size": 0.02641251529623221,
+      "entry_price": 3682.707725,
+      "leverage": 3,
+      "notional": 97.26957411811503,
+      "margin": 32.42319137270501,
+      "opened_at": "2026-12-14T04:11:03.936898+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c:ZRO:SHORT": {
+      "trader": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
+      "coin": "ZRO",
+      "side": "SHORT",
+      "size": 141.80238898891957,
+      "entry_price": 0.65165401,
+      "leverage": 3,
+      "notional": 92.40609541220928,
+      "margin": 30.80203180406976,
+      "opened_at": "2026-12-14T04:11:03.936904+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:XRP:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "XRP",
+      "side": "SHORT",
+      "size": 112.13567337722678,
+      "entry_price": 0.7828533775000001,
+      "leverage": 3,
+      "notional": 87.78579064159882,
+      "margin": 29.261930213866275,
+      "opened_at": "2026-12-14T04:11:03.936909+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:TRUMP:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "TRUMP",
+      "side": "SHORT",
+      "size": 109.05246264589694,
+      "entry_price": 0.7647374400000001,
+      "leverage": 3,
+      "notional": 83.39650110951887,
+      "margin": 27.798833703172956,
+      "opened_at": "2026-12-14T04:11:03.936914+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:HYPE:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 1.2998205912949985,
+      "entry_price": 60.952008750000005,
+      "leverage": 3,
+      "notional": 79.22667605404293,
+      "margin": 26.40889201801431,
+      "opened_at": "2026-12-14T04:11:03.936919+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:BTC:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "BTC",
+      "side": "SHORT",
+      "size": 0.0015916424917454507,
+      "entry_price": 47287.84425,
+      "leverage": 3,
+      "notional": 75.26534225134078,
+      "margin": 25.088447417113596,
+      "opened_at": "2026-12-14T04:11:03.936923+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:SOL:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 1.239340708749693,
+      "entry_price": 57.69363875,
+      "leverage": 3,
+      "notional": 71.50207513877375,
+      "margin": 23.834025046257917,
+      "opened_at": "2026-12-14T04:11:03.936934+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
+    },
+    "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b:PAXG:SHORT": {
+      "trader": "0xc2b14fde015fe4da3a238aa0e6fb7365af32760b",
+      "coin": "PAXG",
+      "side": "SHORT",
+      "size": 0.018444844515005613,
+      "entry_price": 3682.707725,
+      "leverage": 3,
+      "notional": 67.92697138183506,
+      "margin": 22.64232379394502,
+      "opened_at": "2026-12-14T04:11:03.936940+00:00",
+      "signal_ts": "2026-12-14T04:10:51.771126+00:00"
     }
   },
   "equity_history": [
@@ -23425,7 +23509,12 @@
       "ts": "2026-12-13T12:13:29.142598+00:00",
       "equity": 21926.451582089205,
       "cash": 682.5935025832633
+    },
+    {
+      "ts": "2026-12-14T04:11:03.945440+00:00",
+      "equity": 21883.899940962994,
+      "cash": 543.5799297206452
     }
   ],
-  "last_processed_signal_index": 900
+  "last_processed_signal_index": 911
 }
