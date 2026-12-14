@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-14
 
+### 22:02 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT CHIP x3 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED LONG BTC x10 (0xcafe9392...) — trader no longer on shortlist
+- Portfolio equity: $22,459.95 (+124.60%)
+
 ### 04:11 UTC — Position poll (Job B)
 - 11 signals
 - NEW LONG ZEC x10 (0x7a6d5fc5...)

@@ -12071,5 +12071,33 @@
     "leverage": 25,
     "unrealized_pnl": 526400.503123,
     "liquidation_price": 1841.1398165198
+  },
+  {
+    "ts": "2026-12-14T22:02:27.849319+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "CHIP",
+    "side": "SHORT",
+    "size": 899186.0,
+    "entry_price": 0.047185,
+    "position_value_usd": 17117.803882,
+    "leverage": 3,
+    "unrealized_pnl": 25310.852852,
+    "liquidation_price": 0.8533899641
+  },
+  {
+    "ts": "2026-12-14T22:02:27.849319+00:00",
+    "trader": "0xcafe9392d902f6f517b1573371923ebf7ffa7b3b",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 26.0,
+    "entry_price": 79771.0,
+    "position_value_usd": 1229904.0,
+    "leverage": 10,
+    "unrealized_pnl": -844143.962232,
+    "liquidation_price": 18178.5966488023
   }
 ]
