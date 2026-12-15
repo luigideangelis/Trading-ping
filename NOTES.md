@@ -4,6 +4,18 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-15
 
+### 16:28 UTC — Position poll (Job B)
+- 8 signals
+- CLOSED SHORT AVAX x10 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED SHORT KAS x3 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED SHORT KAS x3 (0x47f5a639...) — trader no longer on shortlist
+- CLOSED SHORT BNB x10 (0x641edd3f...) — trader no longer on shortlist
+- CLOSED SHORT CFX x5 (0x5bc43f38...) — trader no longer on shortlist
+- CLOSED SHORT ZRO x5 (0xa9814360...) — trader no longer on shortlist
+- CLOSED SHORT ZEC x10 (0x4fe260d1...) — trader no longer on shortlist
+- CLOSED SHORT BTC x20 (0xc2b14fde...) — trader no longer on shortlist
+- Portfolio equity: $22,651.40 (+126.51%)
+
 ### 06:32 UTC — Daily refresh (Job A)
 - Leaderboard: 47838 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped

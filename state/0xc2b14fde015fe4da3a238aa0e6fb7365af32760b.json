@@ -1,66 +1,56 @@
 {
-  "account_value": 60396.423791,
+  "account_value": 57866.380579,
   "positions": [
-    {
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 1.0,
-      "entry_price": 49999.0,
-      "position_value_usd": 46405.0,
-      "leverage": 20,
-      "unrealized_pnl": 3594.0,
-      "liquidation_price": 1168504.8953096299
-    },
-    {
-      "coin": "SOL",
-      "side": "SHORT",
-      "size": 1000.0,
-      "entry_price": 95.9483,
-      "position_value_usd": 56557.0,
-      "leverage": 20,
-      "unrealized_pnl": 39391.39165,
-      "liquidation_price": 1164.9727502449
-    },
     {
       "coin": "XRP",
       "side": "SHORT",
       "size": 50000.0,
       "entry_price": 1.367114,
-      "position_value_usd": 37986.85,
+      "position_value_usd": 37217.0,
       "leverage": 20,
-      "unrealized_pnl": 30368.864285,
-      "liquidation_price": 22.9280520049
-    },
-    {
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 1000.0,
-      "entry_price": 61.4608,
-      "position_value_usd": 61780.4,
-      "leverage": 10,
-      "unrealized_pnl": -319.54279,
-      "liquidation_price": 1143.8052990486
+      "unrealized_pnl": 31138.714285,
+      "liquidation_price": 23.6475893599
     },
     {
       "coin": "TRUMP",
       "side": "SHORT",
       "size": 10000.0,
       "entry_price": 1.58882,
-      "position_value_usd": 7383.8,
+      "position_value_usd": 7445.5,
       "leverage": 3,
-      "unrealized_pnl": 8504.442842,
-      "liquidation_price": 108.9408699049
+      "unrealized_pnl": 8442.742842,
+      "liquidation_price": 112.5342194946
+    },
+    {
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 1000.0,
+      "entry_price": 61.4608,
+      "position_value_usd": 61554.0,
+      "leverage": 10,
+      "unrealized_pnl": -93.14279,
+      "liquidation_price": 1179.4506949457
+    },
+    {
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 1000.0,
+      "entry_price": 95.9483,
+      "position_value_usd": 55384.0,
+      "leverage": 20,
+      "unrealized_pnl": 40564.39165,
+      "liquidation_price": 1200.5464679932
     },
     {
       "coin": "PAXG",
       "side": "SHORT",
       "size": 100.0,
       "entry_price": 3744.927,
-      "position_value_usd": 364750.0,
+      "position_value_usd": 368400.0,
       "leverage": 10,
-      "unrealized_pnl": 9742.786868,
-      "liquidation_price": 14467.7489904857
+      "unrealized_pnl": 6092.786868,
+      "liquidation_price": 14862.9669494571
     }
   ],
-  "timestamp_ms": 1797285748620
+  "timestamp_ms": 1797352107805
 }

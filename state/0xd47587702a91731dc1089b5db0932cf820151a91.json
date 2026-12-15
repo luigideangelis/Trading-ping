@@ -1,26 +1,26 @@
 {
-  "account_value": 913617.331786,
+  "account_value": 1233616.65347,
   "positions": [
-    {
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 101408.33,
-      "entry_price": 54.6343,
-      "position_value_usd": 6265310.85239,
-      "leverage": 5,
-      "unrealized_pnl": -724928.855207,
-      "liquidation_price": 90.0293963614
-    },
     {
       "coin": "UNI",
       "side": "SHORT",
       "size": 92150.0,
       "entry_price": 5.38747,
-      "position_value_usd": 353782.28,
+      "position_value_usd": 352676.48,
       "leverage": 10,
-      "unrealized_pnl": 142673.722611,
-      "liquidation_price": 34.9235177811
+      "unrealized_pnl": 143779.522611,
+      "liquidation_price": 35.212466391
+    },
+    {
+      "coin": "HYPE",
+      "side": "SHORT",
+      "size": 101408.33,
+      "entry_price": 54.6343,
+      "position_value_usd": 6239350.31991,
+      "leverage": 5,
+      "unrealized_pnl": -698968.322727,
+      "liquidation_price": 90.0468691067
     }
   ],
-  "timestamp_ms": 1797285751737
+  "timestamp_ms": 1797352095103
 }
