@@ -12211,5 +12211,19 @@
     "leverage": 20,
     "unrealized_pnl": 3594.0,
     "liquidation_price": 1168504.8953096299
+  },
+  {
+    "ts": "2026-12-16T07:53:44.853380+00:00",
+    "trader": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 357.79,
+    "entry_price": 702.7182,
+    "position_value_usd": 219475.5418,
+    "leverage": 10,
+    "unrealized_pnl": -31950.014442,
+    "liquidation_price": 0.0
   }
 ]

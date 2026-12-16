@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-16
 
+### 07:53 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG ZEC x10 (0x5f94a519...) — trader no longer on shortlist
+- Portfolio equity: $22,393.52 (+123.94%)
+
 ### 04:16 UTC — Daily refresh (Job A)
 - Leaderboard: 47998 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped

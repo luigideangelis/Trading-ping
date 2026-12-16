@@ -1,24 +1,24 @@
 {
-  "account_value": 400188.481,
+  "account_value": 392449.524877,
   "positions": [
     {
       "coin": "AAVE",
       "side": "SHORT",
       "size": 569.47,
       "entry_price": 131.7,
-      "position_value_usd": 49480.451042,
+      "position_value_usd": 49414.05084,
       "leverage": 8,
-      "unrealized_pnl": 25518.778858,
-      "liquidation_price": 1401.1537482973
+      "unrealized_pnl": 25585.17906,
+      "liquidation_price": 1396.2771368399
     },
     {
       "coin": "VVV",
       "side": "LONG",
       "size": 13000.0,
       "entry_price": 16.3973,
-      "position_value_usd": 292916.0,
+      "position_value_usd": 311272.0,
       "leverage": 3,
-      "unrealized_pnl": 79749.807116,
+      "unrealized_pnl": 98105.807116,
       "liquidation_price": 0.0
     },
     {
@@ -26,21 +26,21 @@
       "side": "SHORT",
       "size": 700000.0,
       "entry_price": 0.70094,
-      "position_value_usd": 377118.0,
+      "position_value_usd": 372169.0,
       "leverage": 10,
-      "unrealized_pnl": 113542.603083,
-      "liquidation_price": 1.6079322486
+      "unrealized_pnl": 118491.603083,
+      "liquidation_price": 1.5969898433
     },
     {
       "coin": "ARB",
       "side": "SHORT",
       "size": 1057889.3,
       "entry_price": 0.16927,
-      "position_value_usd": 104138.622692,
+      "position_value_usd": 104699.304021,
       "leverage": 10,
-      "unrealized_pnl": 74940.290743,
-      "liquidation_price": 0.8059191039
+      "unrealized_pnl": 74379.609414,
+      "liquidation_price": 0.8038867529
     }
   ],
-  "timestamp_ms": 1797352103210
+  "timestamp_ms": 1797407631535
 }
