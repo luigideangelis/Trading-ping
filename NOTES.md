@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-16
 
+### 19:25 UTC — Daily refresh (Job A)
+- Leaderboard: 48004 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x88560b720239179d7f3f9e49ca934a4861593d7f
+-   +0x23b4564f88b0173243fbc6282e62088dbeb53651
+-   +0xbfc79c444c41a74516bf31237ebf586a231480b4
+-   -0x218a65e21eddeece7a9df38c6bbdd89f692b7da2
+-   -0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   -0x3440f23a87f1950e7a88cd248fd270e92d1132c5
+- #1 0x88560b72... acc=$32,280,511 month=$3,202,535 edge=6194bps
+- #2 0xfce053a5... acc=$4,988,640 month=$1,804,103 edge=2043bps
+- #3 0x23b4564f... acc=$2,248,307 month=$163,905 edge=275bps
+- #4 0xd4758770... acc=$10,771,692 month=$8,289,680 edge=10930bps
+- #5 0xbfc79c44... acc=$5,720,125 month=$3,810,420 edge=7185bps
+- Current positions across the shortlist:
+-   0x88560b72... no open positions
+-   0xfce053a5... 1 positions: SHORT ETH x20
+-   0x23b4564f... 2 positions: SHORT PURR x3, SHORT HYPE x10
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0xbfc79c44... 8 positions: SHORT BTC x40, SHORT SOL x20, SHORT XRP x20, SHORT NEAR x10, SHORT GRASS x3, SHORT VVV x3, SHORT PUMP x10, SHORT ZEC x10
+
 ### 18:43 UTC — Position poll (Job B)
 - 4 signals
 - CLOSED SHORT SOL x20 (0x6859da14...) — trader no longer on shortlist
