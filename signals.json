@@ -12295,5 +12295,61 @@
     "leverage": 3,
     "unrealized_pnl": 4777.876382,
     "liquidation_price": 3.9548576153
+  },
+  {
+    "ts": "2026-12-17T14:04:02.116595+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "AAVE",
+    "side": "SHORT",
+    "size": 903.16,
+    "entry_price": 102.3315,
+    "position_value_usd": 83349.02376,
+    "leverage": 10,
+    "unrealized_pnl": 9072.767583,
+    "liquidation_price": 642.7126623749
+  },
+  {
+    "ts": "2026-12-17T14:04:02.116595+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "PNUT",
+    "side": "SHORT",
+    "size": 0.3,
+    "entry_price": 0.04976,
+    "position_value_usd": 0.00321,
+    "leverage": 3,
+    "unrealized_pnl": 0.01172,
+    "liquidation_price": 2347044.0017199996
+  },
+  {
+    "ts": "2026-12-17T14:04:02.116595+00:00",
+    "trader": "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZEC",
+    "side": "SHORT",
+    "size": 500.0,
+    "entry_price": 798.3561,
+    "position_value_usd": 331470.0,
+    "leverage": 10,
+    "unrealized_pnl": 67708.0583,
+    "liquidation_price": 1917.5389771429
+  },
+  {
+    "ts": "2026-12-17T14:04:02.116595+00:00",
+    "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "PNUT",
+    "side": "LONG",
+    "size": 439798.3,
+    "entry_price": 0.04496,
+    "position_value_usd": 4705.84181,
+    "leverage": 3,
+    "unrealized_pnl": -15070.484321,
+    "liquidation_price": 0.0
   }
 ]

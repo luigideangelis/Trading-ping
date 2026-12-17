@@ -4,6 +4,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-17
 
+### 14:04 UTC — Position poll (Job B)
+- 4 signals
+- CLOSED SHORT AAVE x10 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED SHORT PNUT x3 (0x47f5a639...) — trader no longer on shortlist
+- CLOSED SHORT ZEC x10 (0x1bf629cd...) — trader no longer on shortlist
+- CLOSED LONG PNUT x3 (0xcac19662...) — trader no longer on shortlist
+- Portfolio equity: $21,473.16 (+114.73%)
+
 ### 06:56 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT POPCAT x3 (0x47f5a639...) — trader no longer on shortlist
