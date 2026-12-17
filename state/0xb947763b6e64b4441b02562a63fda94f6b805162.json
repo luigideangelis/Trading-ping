@@ -1,24 +1,14 @@
 {
-  "account_value": 170131.233179,
+  "account_value": 213418.005745,
   "positions": [
     {
       "coin": "XMR",
       "side": "LONG",
       "size": 500.0,
       "entry_price": 386.337,
-      "position_value_usd": 180170.0,
+      "position_value_usd": 180340.0,
       "leverage": 5,
-      "unrealized_pnl": -12998.694747,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "BERA",
-      "side": "LONG",
-      "size": 50000.0,
-      "entry_price": 0.0806,
-      "position_value_usd": 3170.0,
-      "leverage": 5,
-      "unrealized_pnl": -860.0,
+      "unrealized_pnl": -12828.694747,
       "liquidation_price": 0.0
     },
     {
@@ -26,11 +16,11 @@
       "side": "SHORT",
       "size": 23.0,
       "entry_price": 57487.4,
-      "position_value_usd": 1044200.0,
+      "position_value_usd": 1056482.0,
       "leverage": 40,
-      "unrealized_pnl": 278011.587712,
-      "liquidation_price": 60067.4791012346
+      "unrealized_pnl": 265729.587712,
+      "liquidation_price": 59323.031641825
     }
   ],
-  "timestamp_ms": 1797516252447
+  "timestamp_ms": 1797536074105
 }
