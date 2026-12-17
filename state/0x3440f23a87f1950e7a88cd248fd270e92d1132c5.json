@@ -1,56 +1,56 @@
 {
-  "account_value": 1145104.167026,
+  "account_value": 776797.901941,
   "positions": [
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 114.49256,
       "entry_price": 58720.3,
-      "position_value_usd": 4915738.0636,
+      "position_value_usd": 5096865.29352,
       "leverage": 40,
-      "unrealized_pnl": 1807301.689001,
-      "liquidation_price": 63065.3464813762
+      "unrealized_pnl": 1626174.459081,
+      "liquidation_price": 62591.7817186366
     },
     {
       "coin": "ETH",
       "side": "SHORT",
-      "size": 1450.2272,
-      "entry_price": 1891.66,
-      "position_value_usd": 1921362.510464,
+      "size": 1573.4931,
+      "entry_price": 1848.76,
+      "position_value_usd": 2161822.17009,
       "leverage": 25,
-      "unrealized_pnl": 821974.618791,
-      "liquidation_price": 2902.4352449889
-    },
-    {
-      "coin": "SOL",
-      "side": "SHORT",
-      "size": 15831.82,
-      "entry_price": 88.6057,
-      "position_value_usd": 845656.6653,
-      "leverage": 20,
-      "unrealized_pnl": 557134.169161,
-      "liquidation_price": 197.2182955993
-    },
-    {
-      "coin": "XRP",
-      "side": "LONG",
-      "size": 12873.0,
-      "entry_price": 1.501292,
-      "position_value_usd": 9281.433,
-      "leverage": 20,
-      "unrealized_pnl": -10044.710049,
-      "liquidation_price": 0.0
+      "unrealized_pnl": 747195.646185,
+      "liquidation_price": 2679.4104263442
     },
     {
       "coin": "HYPE",
       "side": "LONG",
       "size": 16755.0,
       "entry_price": 69.5087,
-      "position_value_usd": 1046802.135,
+      "position_value_usd": 1083864.195,
       "leverage": 10,
-      "unrealized_pnl": -117816.639309,
+      "unrealized_pnl": -80754.579309,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "SOL",
+      "side": "SHORT",
+      "size": 15831.82,
+      "entry_price": 88.6057,
+      "position_value_usd": 863372.47188,
+      "leverage": 20,
+      "unrealized_pnl": 539418.362581,
+      "liquidation_price": 183.6531475906
+    },
+    {
+      "coin": "XRP",
+      "side": "LONG",
+      "size": 12873.0,
+      "entry_price": 1.501292,
+      "position_value_usd": 9471.69594,
+      "leverage": 20,
+      "unrealized_pnl": -9854.447109,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1797446580446
+  "timestamp_ms": 1797468387297
 }
