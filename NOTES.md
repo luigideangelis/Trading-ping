@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-17
+
+### 06:56 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT POPCAT x3 (0x47f5a639...) — trader no longer on shortlist
+- Portfolio equity: $21,786.48 (+117.86%)
+
 ## 2026-12-16
 
 ### 19:25 UTC — Daily refresh (Job A)

@@ -1,34 +1,34 @@
 {
-  "account_value": 251667.34856,
+  "account_value": 478216.63462,
   "positions": [
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 910.1,
       "entry_price": 108.07,
-      "position_value_usd": 49631.3934,
+      "position_value_usd": 50951.0384,
       "leverage": 20,
-      "unrealized_pnl": 48723.195,
-      "liquidation_price": 2233.8808559188
+      "unrealized_pnl": 47403.55,
+      "liquidation_price": 2200.6687170823
     },
     {
       "coin": "MON",
       "side": "SHORT",
       "size": 4327558.0,
       "entry_price": 0.022096,
-      "position_value_usd": 30838.178308,
+      "position_value_usd": 31781.585952,
       "leverage": 5,
-      "unrealized_pnl": 64787.742963,
-      "liquidation_price": 0.4342006107
+      "unrealized_pnl": 63844.335319,
+      "liquidation_price": 0.4276260621
     },
     {
       "coin": "NEAR",
       "side": "LONG",
-      "size": 87278.0,
+      "size": 29348.0,
       "entry_price": 4.72609,
-      "position_value_usd": 196724.612,
+      "position_value_usd": 67551.46552,
       "leverage": 10,
-      "unrealized_pnl": -215759.498093,
+      "unrealized_pnl": -71149.967357,
       "liquidation_price": 0.0
     },
     {
@@ -36,11 +36,11 @@
       "side": "SHORT",
       "size": 63096.7,
       "entry_price": 40.4966,
-      "position_value_usd": 4082671.9735,
+      "position_value_usd": 4121476.444,
       "leverage": 10,
-      "unrealized_pnl": -1527467.32623,
-      "liquidation_price": 95.391219767
+      "unrealized_pnl": -1566271.79673,
+      "liquidation_price": 95.5181606923
     }
   ],
-  "timestamp_ms": 1797468389789
+  "timestamp_ms": 1797490585772
 }

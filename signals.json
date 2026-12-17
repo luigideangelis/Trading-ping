@@ -12281,5 +12281,19 @@
     "leverage": 3,
     "unrealized_pnl": 118.79843,
     "liquidation_price": 89984.7729498932
+  },
+  {
+    "ts": "2026-12-17T06:56:14.790379+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "POPCAT",
+    "side": "SHORT",
+    "size": 156354.0,
+    "entry_price": 0.053334,
+    "position_value_usd": 3561.118704,
+    "leverage": 3,
+    "unrealized_pnl": 4777.876382,
+    "liquidation_price": 3.9548576153
   }
 ]
