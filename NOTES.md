@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-18
+
+### 04:27 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG MNT x5 (0xa20fb0c9...) — trader no longer on shortlist
+- Portfolio equity: $21,413.49 (+114.13%)
+
 ## 2026-12-17
 
 ### 19:34 UTC — Position poll (Job B)

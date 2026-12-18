@@ -12432,5 +12432,19 @@
     "leverage": 5,
     "unrealized_pnl": -860.0,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-18T04:27:26.133560+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "MNT",
+    "side": "LONG",
+    "size": 51698.3,
+    "entry_price": 0.46132,
+    "position_value_usd": 10484.41524,
+    "leverage": 5,
+    "unrealized_pnl": -13365.461344,
+    "liquidation_price": 0.0
   }
 ]
