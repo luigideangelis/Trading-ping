@@ -4,6 +4,13 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-18
 
+### 16:41 UTC — Position poll (Job B)
+- 3 signals
+- NEW SHORT HYPE x10 (0x66799bc6...)
+- NEW SHORT PURR x1 (0x66799bc6...)
+- CLOSED SHORT TRX x10 (0x781e95fd...) — trader no longer on shortlist
+- Portfolio equity: $20,888.64 (+108.89%)
+
 ### 15:43 UTC — Daily refresh (Job A)
 - Leaderboard: 48201 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
