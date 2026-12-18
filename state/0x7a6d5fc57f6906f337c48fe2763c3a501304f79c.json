@@ -1,14 +1,14 @@
 {
-  "account_value": 243201.473662,
+  "account_value": 255465.054377,
   "positions": [
     {
       "coin": "ZEC",
       "side": "LONG",
       "size": 154.42,
       "entry_price": 1099.5364,
-      "position_value_usd": 99925.182,
+      "position_value_usd": 98941.5266,
       "leverage": 10,
-      "unrealized_pnl": -69865.23,
+      "unrealized_pnl": -70848.8854,
       "liquidation_price": 0.0
     },
     {
@@ -16,21 +16,21 @@
       "side": "SHORT",
       "size": 483.61,
       "entry_price": 4089.277,
-      "position_value_usd": 1768223.243,
+      "position_value_usd": 1755117.412,
       "leverage": 10,
-      "unrealized_pnl": 209392.324771,
-      "liquidation_price": 3950.3818717266
+      "unrealized_pnl": 222498.155771,
+      "liquidation_price": 3948.8230965369
     },
     {
       "coin": "ZRO",
       "side": "SHORT",
       "size": 6983.1,
       "entry_price": 1.73913,
-      "position_value_usd": 4620.71727,
+      "position_value_usd": 4605.35445,
       "leverage": 5,
-      "unrealized_pnl": 7523.833182,
-      "liquidation_price": 20.1023991275
+      "unrealized_pnl": 7539.196002,
+      "liquidation_price": 21.7886380101
     }
   ],
-  "timestamp_ms": 1797568059778
+  "timestamp_ms": 1797591492240
 }

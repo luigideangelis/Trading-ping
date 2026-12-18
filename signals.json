@@ -12446,5 +12446,47 @@
     "leverage": 5,
     "unrealized_pnl": -13365.461344,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-18T10:57:59.797637+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "SOL",
+    "side": "SHORT",
+    "size": 1362.42,
+    "entry_price": 93.9573,
+    "position_value_usd": 75836.38446,
+    "leverage": 20,
+    "unrealized_pnl": 52172.997117,
+    "liquidation_price": 738.512561228
+  },
+  {
+    "ts": "2026-12-18T10:57:59.797637+00:00",
+    "trader": "0x1bf629cd9f4dbcc9fca616ccf7a19891007f5bfa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 3700.0,
+    "entry_price": 88.6772,
+    "position_value_usd": 232570.9,
+    "leverage": 10,
+    "unrealized_pnl": 95534.80056,
+    "liquidation_price": 199.3960337212
+  },
+  {
+    "ts": "2026-12-18T10:57:59.797637+00:00",
+    "trader": "0xa98143608a6846453c88f29506d64a8b85532e65",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "NEAR",
+    "side": "LONG",
+    "size": 29348.0,
+    "entry_price": 4.72609,
+    "position_value_usd": 66123.9788,
+    "leverage": 10,
+    "unrealized_pnl": -72577.454077,
+    "liquidation_price": 0.0
   }
 ]
