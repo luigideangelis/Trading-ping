@@ -1,26 +1,26 @@
 {
-  "account_value": 340835.106544,
+  "account_value": 434153.457606,
   "positions": [
     {
       "coin": "VVV",
       "side": "SHORT",
       "size": 16000.0,
       "entry_price": 21.2605,
-      "position_value_usd": 455488.0,
+      "position_value_usd": 451104.0,
       "leverage": 3,
-      "unrealized_pnl": -115318.823668,
-      "liquidation_price": 79.119738523
+      "unrealized_pnl": -110934.823668,
+      "liquidation_price": 83.9830074404
     },
     {
       "coin": "USELESS",
       "side": "SHORT",
       "size": 1500000.0,
       "entry_price": 0.096874,
-      "position_value_usd": 150525.0,
-      "leverage": 3,
-      "unrealized_pnl": -5212.568359,
-      "liquidation_price": 0.6406352109
+      "position_value_usd": 148075.5,
+      "leverage": 2,
+      "unrealized_pnl": -2763.068359,
+      "liquidation_price": 0.693799746
     }
   ],
-  "timestamp_ms": 1797659865365
+  "timestamp_ms": 1797681052701
 }
