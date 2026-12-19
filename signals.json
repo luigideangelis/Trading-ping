@@ -12568,5 +12568,19 @@
     "leverage": 10,
     "unrealized_pnl": 109957.00493,
     "liquidation_price": 41.6542051093
+  },
+  {
+    "ts": "2026-12-19T20:03:56.524804+00:00",
+    "trader": "0x4fe260d11bf48ba3a94459771259c910a398ac59",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 8.34464,
+    "entry_price": 43908.4,
+    "position_value_usd": 393733.49376,
+    "leverage": 40,
+    "unrealized_pnl": 27333.14267,
+    "liquidation_price": 0.0
   }
 ]
