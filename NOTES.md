@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-19
 
+### 16:40 UTC — Position poll (Job B)
+- 2 signals
+- NEW LONG ZEC x10 (0xffe4e398...)
+- NEW LONG HYPE x10 (0xffe4e398...)
+- Portfolio equity: $19,808.63 (+98.09%)
+
 ### 14:57 UTC — Daily refresh (Job A)
 - Leaderboard: 48413 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
