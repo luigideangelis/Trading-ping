@@ -2,6 +2,14 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-20
+
+### 04:01 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT BTC x40 (0x535694f2...)
+- CLOSED LONG ASTER x5 (0x4a96036f...) — trader no longer on shortlist
+- Portfolio equity: $19,771.79 (+97.72%)
+
 ## 2026-12-19
 
 ### 20:04 UTC — Position poll (Job B)

@@ -12582,5 +12582,32 @@
     "leverage": 40,
     "unrealized_pnl": 27333.14267,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-20T04:01:43.913877+00:00",
+    "trader": "0x535694f279284faee42c7764dc2eee958d255a14",
+    "type": "CLOSED",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 20.50448,
+    "entry_price": 50787.8,
+    "position_value_usd": 965514.95424,
+    "leverage": 40,
+    "unrealized_pnl": 75862.62976,
+    "liquidation_price": 91245.9918931779
+  },
+  {
+    "ts": "2026-12-20T04:01:43.913877+00:00",
+    "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ASTER",
+    "side": "LONG",
+    "size": 290000.0,
+    "entry_price": 0.598836,
+    "position_value_usd": 118044.5,
+    "leverage": 5,
+    "unrealized_pnl": -55617.99252,
+    "liquidation_price": 0.0
   }
 ]

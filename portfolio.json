@@ -1,5 +1,5 @@
 {
-  "cash": 1499.1577363630008,
+  "cash": 1602.5170485207261,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -2522,18 +2522,6 @@
       "opened_at": "2026-11-16T15:00:38.733256+00:00",
       "signal_ts": "2026-11-16T15:00:29.147693+00:00"
     },
-    "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:ASTER:LONG": {
-      "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
-      "coin": "ASTER",
-      "side": "LONG",
-      "size": 380.94631446471794,
-      "entry_price": 0.56001987,
-      "leverage": 3,
-      "notional": 213.33750550351044,
-      "margin": 71.11250183450348,
-      "opened_at": "2026-11-16T15:00:38.733282+00:00",
-      "signal_ts": "2026-11-16T15:00:29.147693+00:00"
-    },
     "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e:BTC:SHORT": {
       "trader": "0x4a96036fb1529561fa3eeeb2781fad2d4f25500e",
       "coin": "BTC",
@@ -4897,18 +4885,6 @@
       "margin": 22.64232379394502,
       "opened_at": "2026-12-14T04:11:03.936940+00:00",
       "signal_ts": "2026-12-14T04:10:51.771126+00:00"
-    },
-    "0x535694f279284faee42c7764dc2eee958d255a14:BTC:SHORT": {
-      "trader": "0x535694f279284faee42c7764dc2eee958d255a14",
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 0.006223429114345137,
-      "entry_price": 45913.53175,
-      "leverage": 3,
-      "notional": 285.7396102353598,
-      "margin": 95.24653674511994,
-      "opened_at": "2026-12-17T19:34:35.927500+00:00",
-      "signal_ts": "2026-12-17T19:34:24.923757+00:00"
     },
     "0xe71cbf47fff309813bcea54f3ecf49a5f129264d:BTC:LONG": {
       "trader": "0xe71cbf47fff309813bcea54f3ecf49a5f129264d",
@@ -23333,7 +23309,12 @@
       "ts": "2026-12-19T23:45:40.058643+00:00",
       "equity": 19678.005851442438,
       "cash": 1499.1577363630008
+    },
+    {
+      "ts": "2026-12-20T04:01:57.376459+00:00",
+      "equity": 19771.788946263565,
+      "cash": 1602.5170485207261
     }
   ],
-  "last_processed_signal_index": 948
+  "last_processed_signal_index": 950
 }
