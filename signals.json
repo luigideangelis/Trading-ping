@@ -12689,5 +12689,33 @@
     "leverage": 10,
     "unrealized_pnl": 42496.372759,
     "liquidation_price": 0.4459685988
+  },
+  {
+    "ts": "2026-12-20T19:55:39.355222+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ONDO",
+    "side": "SHORT",
+    "size": 198422.0,
+    "entry_price": 0.409138,
+    "position_value_usd": 40351.09792,
+    "leverage": 10,
+    "unrealized_pnl": 40830.934562,
+    "liquidation_price": 3.4835131349
+  },
+  {
+    "ts": "2026-12-20T19:55:39.355222+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ONDO",
+    "side": "SHORT",
+    "size": 941244.0,
+    "entry_price": 0.388737,
+    "position_value_usd": 191411.37984,
+    "leverage": 10,
+    "unrealized_pnl": 174485.662926,
+    "liquidation_price": 1.1578659002
   }
 ]

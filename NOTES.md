@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-20
 
+### 19:55 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT ONDO x10 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED SHORT ONDO x10 (0x47f5a639...) — trader no longer on shortlist
+- Portfolio equity: $19,659.75 (+96.60%)
+
 ### 15:58 UTC — Position poll (Job B)
 - 6 signals
 - NEW SHORT HYPE x10 (0xf02d028f...)
