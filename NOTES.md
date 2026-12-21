@@ -4,6 +4,18 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-21
 
+### 21:30 UTC — Position poll (Job B)
+- 8 signals
+- NEW LONG BNB x10 (0x67fcc46e...)
+- NEW SHORT BTC x40 (0x67fcc46e...)
+- NEW SHORT ETH x25 (0x67fcc46e...)
+- CLOSED SHORT VVV x3 (0xc435249d...) — trader no longer on shortlist
+- CLOSED SHORT HBAR x5 (0xc435249d...) — trader no longer on shortlist
+- CLOSED SHORT BTC x20 (0x5bc43f38...) — trader no longer on shortlist
+- CLOSED SHORT AERO x3 (0x5bc43f38...) — trader no longer on shortlist
+- CLOSED LONG FET x5 (0x5bc43f38...) — trader no longer on shortlist
+- Portfolio equity: $20,939.51 (+109.40%)
+
 ### 18:52 UTC — Daily refresh (Job A)
 - Leaderboard: 48354 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
