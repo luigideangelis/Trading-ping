@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-21
+
+### 12:43 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT USELESS x3 (0xc435249d...) — trader no longer on shortlist
+- Portfolio equity: $20,620.00 (+106.20%)
+
 ## 2026-12-20
 
 ### 19:55 UTC — Position poll (Job B)
