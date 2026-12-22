@@ -1,5 +1,5 @@
 {
-  "cash": 1642.9605365973646,
+  "cash": 1773.0003228513008,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -2185,18 +2185,6 @@
       "margin": 4.052596337764305,
       "opened_at": "2026-11-11T15:00:34.330475+00:00",
       "signal_ts": "2026-11-11T15:00:27.024877+00:00"
-    },
-    "0x4c0e6c0f7ba62536202cd9c607dfd9b4f071829f:BTC:SHORT": {
-      "trader": "0x4c0e6c0f7ba62536202cd9c607dfd9b4f071829f",
-      "coin": "BTC",
-      "side": "SHORT",
-      "size": 0.00012636416256222669,
-      "entry_price": 74447.25775,
-      "leverage": 3,
-      "notional": 9.40746538063299,
-      "margin": 3.13582179354433,
-      "opened_at": "2026-11-11T18:00:33.641560+00:00",
-      "signal_ts": "2026-11-11T18:00:25.526643+00:00"
     },
     "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b:MELANIA:SHORT": {
       "trader": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
@@ -4753,18 +4741,6 @@
       "margin": 85.3240290179416,
       "opened_at": "2026-12-18T16:41:48.785794+00:00",
       "signal_ts": "2026-12-18T16:41:34.976303+00:00"
-    },
-    "0xffe4e3986d18333402564ea64f3a83fcc1907b52:ZEC:LONG": {
-      "trader": "0xffe4e3986d18333402564ea64f3a83fcc1907b52",
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 0.3649443004239345,
-      "entry_price": 667.1283974999999,
-      "leverage": 3,
-      "notional": 243.46470631857795,
-      "margin": 81.15490210619265,
-      "opened_at": "2026-12-19T16:40:43.502130+00:00",
-      "signal_ts": "2026-12-19T16:40:33.115354+00:00"
     },
     "0xffe4e3986d18333402564ea64f3a83fcc1907b52:HYPE:LONG": {
       "trader": "0xffe4e3986d18333402564ea64f3a83fcc1907b52",
@@ -23268,7 +23244,12 @@
       "ts": "2026-12-22T18:54:03.111916+00:00",
       "equity": 21356.80294749873,
       "cash": 1642.9605365973646
+    },
+    {
+      "ts": "2026-12-22T23:42:56.049151+00:00",
+      "equity": 20355.629914076795,
+      "cash": 1773.0003228513008
     }
   ],
-  "last_processed_signal_index": 972
+  "last_processed_signal_index": 974
 }

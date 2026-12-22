@@ -12910,5 +12910,33 @@
     "leverage": 3,
     "unrealized_pnl": 618431.386523,
     "liquidation_price": 102.267375442
+  },
+  {
+    "ts": "2026-12-22T23:42:41.231341+00:00",
+    "trader": "0x4c0e6c0f7ba62536202cd9c607dfd9b4f071829f",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "BTC",
+    "side": "SHORT",
+    "size": 3.0,
+    "entry_price": 61145.4,
+    "position_value_usd": 135627.0,
+    "leverage": 20,
+    "unrealized_pnl": 47809.265169,
+    "liquidation_price": 98084.2328793416
+  },
+  {
+    "ts": "2026-12-22T23:42:41.231341+00:00",
+    "trader": "0xffe4e3986d18333402564ea64f3a83fcc1907b52",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 456.71,
+    "entry_price": 747.4935,
+    "position_value_usd": 272253.9652,
+    "leverage": 10,
+    "unrealized_pnl": -69133.793012,
+    "liquidation_price": 0.0
   }
 ]
