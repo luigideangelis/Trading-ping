@@ -12840,5 +12840,47 @@
     "leverage": 5,
     "unrealized_pnl": -33.940359,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-22T03:06:21.068900+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "PENDLE",
+    "side": "SHORT",
+    "size": 1158.0,
+    "entry_price": 1.875906,
+    "position_value_usd": 1040.12718,
+    "leverage": 5,
+    "unrealized_pnl": 1132.172593,
+    "liquidation_price": 526.4238570184
+  },
+  {
+    "ts": "2026-12-22T03:06:21.068900+00:00",
+    "trader": "0x34ea1e25034eb9d49f23c5c55483c84a9d642f47",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "VVV",
+    "side": "SHORT",
+    "size": 8000.0,
+    "entry_price": 21.2605,
+    "position_value_usd": 235464.0,
+    "leverage": 3,
+    "unrealized_pnl": -65379.412237,
+    "liquidation_price": 115.5249747341
+  },
+  {
+    "ts": "2026-12-22T03:06:21.068900+00:00",
+    "trader": "0x4c0e6c0f7ba62536202cd9c607dfd9b4f071829f",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 1000.0,
+    "entry_price": 63.3859,
+    "position_value_usd": 65053.0,
+    "leverage": 10,
+    "unrealized_pnl": -1667.092005,
+    "liquidation_price": 226.8752782914
   }
 ]

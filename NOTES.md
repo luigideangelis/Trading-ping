@@ -2,6 +2,15 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-22
+
+### 03:06 UTC — Position poll (Job B)
+- 3 signals
+- CLOSED SHORT PENDLE x5 (0xc435249d...) — trader no longer on shortlist
+- CLOSED SHORT VVV x3 (0x34ea1e25...) — trader no longer on shortlist
+- CLOSED SHORT HYPE x10 (0x4c0e6c0f...) — trader no longer on shortlist
+- Portfolio equity: $20,766.23 (+107.66%)
+
 ## 2026-12-21
 
 ### 21:30 UTC — Position poll (Job B)
