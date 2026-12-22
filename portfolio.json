@@ -1,5 +1,5 @@
 {
-  "cash": 1513.4779342121005,
+  "cash": 1642.9605365973646,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -2234,18 +2234,6 @@
       "opened_at": "2026-11-13T15:00:36.161413+00:00",
       "signal_ts": "2026-11-13T15:00:28.525533+00:00"
     },
-    "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b:APEX:SHORT": {
-      "trader": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
-      "coin": "APEX",
-      "side": "SHORT",
-      "size": 1024.7627217794316,
-      "entry_price": 0.164067925,
-      "leverage": 3,
-      "notional": 168.13069337970364,
-      "margin": 56.04356445990121,
-      "opened_at": "2026-11-13T15:00:36.161418+00:00",
-      "signal_ts": "2026-11-13T15:00:28.525533+00:00"
-    },
     "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b:ETH:SHORT": {
       "trader": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
       "coin": "ETH",
@@ -2760,18 +2748,6 @@
       "notional": 82.23472550146506,
       "margin": 27.41157516715502,
       "opened_at": "2026-11-21T15:00:33.352982+00:00",
-      "signal_ts": "2026-11-21T15:00:23.185961+00:00"
-    },
-    "0x45d26f28196d226497130c4bac709d808fed4029:APEX:SHORT": {
-      "trader": "0x45d26f28196d226497130c4bac709d808fed4029",
-      "coin": "APEX",
-      "side": "SHORT",
-      "size": 570.7760352090153,
-      "entry_price": 0.13687153000000002,
-      "leverage": 3,
-      "notional": 78.12298922639181,
-      "margin": 26.04099640879727,
-      "opened_at": "2026-11-21T15:00:33.352987+00:00",
       "signal_ts": "2026-11-21T15:00:23.185961+00:00"
     },
     "0x45d26f28196d226497130c4bac709d808fed4029:DOGE:SHORT": {
@@ -23282,7 +23258,12 @@
       "ts": "2026-12-22T03:06:30.600096+00:00",
       "equity": 20766.23470535136,
       "cash": 1513.4779342121005
+    },
+    {
+      "ts": "2026-12-22T11:06:41.085733+00:00",
+      "equity": 20907.851135788518,
+      "cash": 1642.9605365973646
     }
   ],
-  "last_processed_signal_index": 970
+  "last_processed_signal_index": 972
 }

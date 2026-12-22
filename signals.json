@@ -12882,5 +12882,33 @@
     "leverage": 10,
     "unrealized_pnl": -1667.092005,
     "liquidation_price": 226.8752782914
+  },
+  {
+    "ts": "2026-12-22T11:06:27.572919+00:00",
+    "trader": "0xaea8e3bd369217cc6e3e6abddf0da318fba8e59b",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "APEX",
+    "side": "SHORT",
+    "size": 30000.0,
+    "entry_price": 0.992061,
+    "position_value_usd": 3720.3,
+    "leverage": 3,
+    "unrealized_pnl": 26041.54279,
+    "liquidation_price": 38.7729382706
+  },
+  {
+    "ts": "2026-12-22T11:06:27.572919+00:00",
+    "trader": "0x45d26f28196d226497130c4bac709d808fed4029",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "APEX",
+    "side": "SHORT",
+    "size": 264770.0,
+    "entry_price": 2.45974,
+    "position_value_usd": 32834.1277,
+    "leverage": 3,
+    "unrealized_pnl": 618431.386523,
+    "liquidation_price": 102.267375442
   }
 ]

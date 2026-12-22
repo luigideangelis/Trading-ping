@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-22
 
+### 11:06 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT APEX x3 (0xaea8e3bd...) — trader no longer on shortlist
+- CLOSED SHORT APEX x3 (0x45d26f28...) — trader no longer on shortlist
+- Portfolio equity: $20,907.85 (+109.08%)
+
 ### 03:06 UTC — Position poll (Job B)
 - 3 signals
 - CLOSED SHORT PENDLE x5 (0xc435249d...) — trader no longer on shortlist
