@@ -4,6 +4,25 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-22
 
+### 16:40 UTC — Daily refresh (Job A)
+- Leaderboard: 48407 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+-   +0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   +0x61387d7e85508811de339276e013e0517f3782ad
+-   -0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d
+-   -0xebe837cd345469cbc5d6e1fd3d15ee5079ac885f
+- #1 0x7accb9f2... acc=$3,730,341 month=$148,252 edge=248bps
+- #2 0xf02d028f... acc=$8,845,961 month=$1,831,632 edge=1255bps
+- #3 0x66799bc6... acc=$7,046,447 month=$266,818 edge=263bps
+- #4 0x9a80d88c... acc=$26,555,267 month=$8,424,273 edge=7725bps
+- #5 0x61387d7e... acc=$129,497 month=$114,639 edge=24bps
+- Current positions across the shortlist:
+-   0x7accb9f2... no open positions
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0x66799bc6... 2 positions: SHORT PURR x1, SHORT HYPE x10
+-   0x9a80d88c... no open positions
+-   0x61387d7e... no open positions
+
 ### 11:06 UTC — Position poll (Job B)
 - 2 signals
 - CLOSED SHORT APEX x3 (0xaea8e3bd...) — trader no longer on shortlist
