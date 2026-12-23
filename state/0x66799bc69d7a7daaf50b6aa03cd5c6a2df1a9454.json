@@ -1,26 +1,26 @@
 {
-  "account_value": 373866.692819,
+  "account_value": 441823.611015,
   "positions": [
-    {
-      "coin": "PURR",
-      "side": "SHORT",
-      "size": 1454974.0,
-      "entry_price": 0.090217,
-      "position_value_usd": 102844.83719,
-      "leverage": 3,
-      "unrealized_pnl": 28419.503149,
-      "liquidation_price": 3.5447788394
-    },
     {
       "coin": "HYPE",
       "side": "SHORT",
-      "size": 48304.92,
-      "entry_price": 68.3897,
-      "position_value_usd": 3197109.43512,
+      "size": 57804.92,
+      "entry_price": 68.3787,
+      "position_value_usd": 3976053.61728,
       "leverage": 10,
-      "unrealized_pnl": 106451.862494,
-      "liquidation_price": 182.454722614
+      "unrealized_pnl": -23427.200586,
+      "liquidation_price": 164.0011535493
+    },
+    {
+      "coin": "PURR",
+      "side": "SHORT",
+      "size": 1560978.0,
+      "entry_price": 0.088895,
+      "position_value_usd": 113305.149108,
+      "leverage": 3,
+      "unrealized_pnl": 25459.207617,
+      "liquidation_price": 3.2459926394
     }
   ],
-  "timestamp_ms": 1798031858891
+  "timestamp_ms": 1798055356140
 }

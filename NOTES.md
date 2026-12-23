@@ -4,6 +4,14 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 19:49 UTC — Position poll (Job B)
+- 4 signals
+- NEW LONG BTC x40 (0xfd6a5315...)
+- NEW LONG HYPE x10 (0xfd6a5315...)
+- CLOSED SHORT ZRO x5 (0xc435249d...) — trader no longer on shortlist
+- CLOSED LONG ZEC x10 (0xc435249d...) — trader no longer on shortlist
+- Portfolio equity: $20,421.73 (+104.22%)
+
 ### 16:31 UTC — Daily refresh (Job A)
 - Leaderboard: 48537 traders fetched, 5 shortlisted
 - Shortlist change: +1 new, -1 dropped

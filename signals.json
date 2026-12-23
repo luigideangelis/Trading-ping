@@ -12952,5 +12952,59 @@
     "leverage": 3,
     "unrealized_pnl": 42548.121389,
     "liquidation_price": 0.0495883854
+  },
+  {
+    "ts": "2026-12-23T19:49:06.771580+00:00",
+    "trader": "0xfd6a531508649697c6e133adcb82efcd0c737737",
+    "type": "NEW",
+    "coin": "BTC",
+    "side": "LONG",
+    "size": 41.79742,
+    "entry_price": 62703.1,
+    "position_value_usd": 1968449.4949,
+    "leverage": 40,
+    "unrealized_pnl": -652379.376462,
+    "liquidation_price": 3729.4399263418
+  },
+  {
+    "ts": "2026-12-23T19:49:06.771580+00:00",
+    "trader": "0xfd6a531508649697c6e133adcb82efcd0c737737",
+    "type": "NEW",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 27406.55,
+    "entry_price": 72.8883,
+    "position_value_usd": 1883432.9291,
+    "leverage": 10,
+    "unrealized_pnl": -114186.293845,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-23T19:49:06.771580+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZRO",
+    "side": "SHORT",
+    "size": 63416.5,
+    "entry_price": 2.07028,
+    "position_value_usd": 39155.249595,
+    "leverage": 5,
+    "unrealized_pnl": 92134.766703,
+    "liquidation_price": 9.1289437979
+  },
+  {
+    "ts": "2026-12-23T19:49:06.771580+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 0.29,
+    "entry_price": 735.8948,
+    "position_value_usd": 210.8793,
+    "leverage": 10,
+    "unrealized_pnl": -2.5302,
+    "liquidation_price": 0.0
   }
 ]
