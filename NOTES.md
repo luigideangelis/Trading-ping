@@ -4,6 +4,23 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-23
 
+### 16:31 UTC — Daily refresh (Job A)
+- Leaderboard: 48537 traders fetched, 5 shortlisted
+- Shortlist change: +1 new, -1 dropped
+-   +0xfd6a531508649697c6e133adcb82efcd0c737737
+-   -0x66799bc69d7a7daaf50b6aa03cd5c6a2df1a9454
+- #1 0x7accb9f2... acc=$3,765,625 month=$120,870 edge=202bps
+- #2 0xf02d028f... acc=$9,128,920 month=$1,869,325 edge=1281bps
+- #3 0xfd6a5315... acc=$5,809,508 month=$350,572 edge=381bps
+- #4 0x9a80d88c... acc=$27,334,930 month=$9,102,927 edge=8320bps
+- #5 0x61387d7e... acc=$129,624 month=$69,468 edge=17bps
+- Current positions across the shortlist:
+-   0x7accb9f2... no open positions
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0xfd6a5315... 2 positions: LONG BTC x40, LONG HYPE x10
+-   0x9a80d88c... no open positions
+-   0x61387d7e... no open positions
+
 ### 13:17 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT GRIFFAIN x3 (0x641edd3f...) — trader no longer on shortlist
