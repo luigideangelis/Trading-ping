@@ -12938,5 +12938,19 @@
     "leverage": 10,
     "unrealized_pnl": -69133.793012,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-23T13:17:38.446669+00:00",
+    "trader": "0x641edd3f198101eb13ce9228a415cbf02b62b6c8",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "GRIFFAIN",
+    "side": "SHORT",
+    "size": 3684395.0,
+    "entry_price": 0.020653,
+    "position_value_usd": 33546.416475,
+    "leverage": 3,
+    "unrealized_pnl": 42548.121389,
+    "liquidation_price": 0.0495883854
   }
 ]

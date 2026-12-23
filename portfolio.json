@@ -1,5 +1,5 @@
 {
-  "cash": 1773.0003228513008,
+  "cash": 1774.0539608860224,
   "starting_cash": 10000.0,
   "open_positions": {
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e:CASHCAT:SHORT": {
@@ -1597,18 +1597,6 @@
       "margin": 0.884956960602695,
       "opened_at": "2026-10-30T14:15:21.138594+00:00",
       "signal_ts": "2026-10-30T14:15:16.647987+00:00"
-    },
-    "0x641edd3f198101eb13ce9228a415cbf02b62b6c8:GRIFFAIN:SHORT": {
-      "trader": "0x641edd3f198101eb13ce9228a415cbf02b62b6c8",
-      "coin": "GRIFFAIN",
-      "side": "SHORT",
-      "size": 152.96127621101016,
-      "entry_price": 0.012131931,
-      "leverage": 3,
-      "notional": 1.8557156486639168,
-      "margin": 0.6185718828879723,
-      "opened_at": "2026-10-31T14:15:19.715742+00:00",
-      "signal_ts": "2026-10-31T14:15:15.937057+00:00"
     },
     "0x641edd3f198101eb13ce9228a415cbf02b62b6c8:MON:SHORT": {
       "trader": "0x641edd3f198101eb13ce9228a415cbf02b62b6c8",
@@ -23254,7 +23242,12 @@
       "ts": "2026-12-23T05:12:47.381868+00:00",
       "equity": 20912.4825398625,
       "cash": 1773.0003228513008
+    },
+    {
+      "ts": "2026-12-23T13:17:51.977500+00:00",
+      "equity": 20688.77401488063,
+      "cash": 1774.0539608860224
     }
   ],
-  "last_processed_signal_index": 974
+  "last_processed_signal_index": 975
 }

@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-23
+
+### 13:17 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT GRIFFAIN x3 (0x641edd3f...) — trader no longer on shortlist
+- Portfolio equity: $20,688.77 (+106.89%)
+
 ## 2026-12-22
 
 ### 23:42 UTC — Position poll (Job B)

@@ -1,46 +1,36 @@
 {
-  "account_value": 158466.072952,
+  "account_value": 180060.44198,
   "positions": [
-    {
-      "coin": "GRIFFAIN",
-      "side": "SHORT",
-      "size": 3684395.0,
-      "entry_price": 0.020653,
-      "position_value_usd": 33546.416475,
-      "leverage": 3,
-      "unrealized_pnl": 42548.121389,
-      "liquidation_price": 0.0495883854
-    },
     {
       "coin": "MON",
       "side": "SHORT",
       "size": 9785557.0,
       "entry_price": 0.02963,
-      "position_value_usd": 79996.928475,
+      "position_value_usd": 83059.807816,
       "leverage": 5,
-      "unrealized_pnl": 209953.574479,
-      "liquidation_price": 0.0243413345
+      "unrealized_pnl": 206890.695138,
+      "liquidation_price": 0.0257797276
     },
     {
       "coin": "MEGA",
       "side": "SHORT",
       "size": 1818951.0,
       "entry_price": 0.053483,
-      "position_value_usd": 68841.838497,
+      "position_value_usd": 69269.291982,
       "leverage": 3,
-      "unrealized_pnl": 28442.08955,
-      "liquidation_price": 0.1198485398
+      "unrealized_pnl": 28014.636065,
+      "liquidation_price": 0.1257919438
     },
     {
       "coin": "STRK",
       "side": "SHORT",
       "size": 6697792.1,
       "entry_price": 0.04951,
-      "position_value_usd": 361345.883795,
+      "position_value_usd": 357126.274772,
       "leverage": 5,
-      "unrealized_pnl": -29697.087088,
-      "liquidation_price": 0.0775692144
+      "unrealized_pnl": -25477.478065,
+      "liquidation_price": 0.0785834277
     }
   ],
-  "timestamp_ms": 1798002760217
+  "timestamp_ms": 1798031861706
 }

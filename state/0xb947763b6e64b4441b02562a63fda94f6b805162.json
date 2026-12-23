@@ -1,14 +1,14 @@
 {
-  "account_value": 283521.435864,
+  "account_value": 263150.418866,
   "positions": [
     {
       "coin": "XMR",
       "side": "LONG",
       "size": 500.0,
       "entry_price": 386.337,
-      "position_value_usd": 185725.0,
+      "position_value_usd": 176320.0,
       "leverage": 5,
-      "unrealized_pnl": -7443.694747,
+      "unrealized_pnl": -16848.694747,
       "liquidation_price": 0.0
     },
     {
@@ -16,11 +16,11 @@
       "side": "SHORT",
       "size": 23.0,
       "entry_price": 57487.4,
-      "position_value_usd": 1084450.0,
+      "position_value_usd": 1086037.0,
       "leverage": 40,
-      "unrealized_pnl": 237761.587712,
-      "liquidation_price": 58169.5169615459
+      "unrealized_pnl": 236174.587712,
+      "liquidation_price": 58249.0848130972
     }
   ],
-  "timestamp_ms": 1798002765274
+  "timestamp_ms": 1798031868653
 }
