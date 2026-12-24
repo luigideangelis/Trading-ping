@@ -13062,5 +13062,19 @@
     "leverage": 5,
     "unrealized_pnl": -5018.694747,
     "liquidation_price": 60.1511012489
+  },
+  {
+    "ts": "2026-12-24T23:57:47.573278+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "CASHCAT",
+    "side": "SHORT",
+    "size": 6663.0,
+    "entry_price": 0.054175,
+    "position_value_usd": 318.371466,
+    "leverage": 3,
+    "unrealized_pnl": 42.600003,
+    "liquidation_price": 30.6551200754
   }
 ]
