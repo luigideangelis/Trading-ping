@@ -13048,5 +13048,19 @@
     "leverage": 5,
     "unrealized_pnl": 11.744886,
     "liquidation_price": 3276971.2736523123
+  },
+  {
+    "ts": "2026-12-24T19:50:12.607120+00:00",
+    "trader": "0xb947763b6e64b4441b02562a63fda94f6b805162",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "XMR",
+    "side": "LONG",
+    "size": 500.0,
+    "entry_price": 386.337,
+    "position_value_usd": 188150.0,
+    "leverage": 5,
+    "unrealized_pnl": -5018.694747,
+    "liquidation_price": 60.1511012489
   }
 ]

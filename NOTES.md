@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-24
 
+### 19:50 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG XMR x5 (0xb947763b...) — trader no longer on shortlist
+- Portfolio equity: $19,906.91 (+99.07%)
+
 ### 16:25 UTC — Daily refresh (Job A)
 - Leaderboard: 48819 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
