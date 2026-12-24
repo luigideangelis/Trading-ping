@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-24
 
+### 16:25 UTC — Daily refresh (Job A)
+- Leaderboard: 48819 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   +0x6dbde1a1e0f199b0252e593a422b9340af03075a
+-   +0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   -0xfd6a531508649697c6e133adcb82efcd0c737737
+-   -0x9a80d88c21be60e870d07d852390e92d09223cf2
+-   -0x61387d7e85508811de339276e013e0517f3782ad
+- #1 0x03ef8f73... acc=$12,444,917 month=$399,861 edge=361bps
+- #2 0x6dbde1a1... acc=$14,494,056 month=$828,749 edge=982bps
+- #3 0x7accb9f2... acc=$3,914,898 month=$219,351 edge=373bps
+- #4 0xf02d028f... acc=$10,275,067 month=$2,799,808 edge=1919bps
+- #5 0x803d77ff... acc=$4,301,197 month=$2,695,520 edge=1879bps
+- Current positions across the shortlist:
+-   0x03ef8f73... 1 positions: SHORT HYPE x10
+-   0x6dbde1a1... no open positions
+-   0x7accb9f2... no open positions
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0x803d77ff... 1 positions: SHORT WLFI x5
+
 ### 13:27 UTC — Position poll (Job B)
 - 3 signals
 - CLOSED SHORT GRASS x3 (0xc435249d...) — trader no longer on shortlist
