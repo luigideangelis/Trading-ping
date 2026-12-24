@@ -13006,5 +13006,47 @@
     "leverage": 10,
     "unrealized_pnl": -2.5302,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-24T13:27:22.501841+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "GRASS",
+    "side": "SHORT",
+    "size": 0.5,
+    "entry_price": 0.49554,
+    "position_value_usd": 0.1534,
+    "leverage": 3,
+    "unrealized_pnl": 0.094372,
+    "liquidation_price": 704374.940190857
+  },
+  {
+    "ts": "2026-12-24T13:27:22.501841+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "CHIP",
+    "side": "SHORT",
+    "size": 1072.0,
+    "entry_price": 0.045091,
+    "position_value_usd": 18.796448,
+    "leverage": 3,
+    "unrealized_pnl": 29.541628,
+    "liquidation_price": 328.5504786788
+  },
+  {
+    "ts": "2026-12-24T13:27:22.501841+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "XMR",
+    "side": "SHORT",
+    "size": 0.114,
+    "entry_price": 477.785,
+    "position_value_usd": 42.72264,
+    "leverage": 5,
+    "unrealized_pnl": 11.744886,
+    "liquidation_price": 3276971.2736523123
   }
 ]

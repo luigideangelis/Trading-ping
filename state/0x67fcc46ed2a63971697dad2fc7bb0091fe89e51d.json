@@ -1,14 +1,14 @@
 {
-  "account_value": 905176.125096,
+  "account_value": 744870.442942,
   "positions": [
     {
       "coin": "BNB",
       "side": "LONG",
       "size": 18.919,
       "entry_price": 700.775,
-      "position_value_usd": 8660.36144,
+      "position_value_usd": 8785.03765,
       "leverage": 10,
-      "unrealized_pnl": -4597.617497,
+      "unrealized_pnl": -4472.941287,
       "liquidation_price": 0.0
     },
     {
@@ -16,21 +16,21 @@
       "side": "SHORT",
       "size": 222.6675,
       "entry_price": 50083.0,
-      "position_value_usd": 10645510.5075,
+      "position_value_usd": 10806944.445,
       "leverage": 40,
-      "unrealized_pnl": 506348.227408,
-      "liquidation_price": 76932.3634425431
+      "unrealized_pnl": 344914.289908,
+      "liquidation_price": 76937.3054918762
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 3.0929,
       "entry_price": 2626.11,
-      "position_value_usd": 4782.24198,
+      "position_value_usd": 4848.73933,
       "leverage": 25,
-      "unrealized_pnl": 3340.068149,
-      "liquidation_price": 2082811.0263224626
+      "unrealized_pnl": 3273.570799,
+      "liquidation_price": 2031374.4834148928
     }
   ],
-  "timestamp_ms": 1798091601561
+  "timestamp_ms": 1798118853007
 }
