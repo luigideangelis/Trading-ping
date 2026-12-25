@@ -2,6 +2,27 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-25
+
+### 16:30 UTC — Daily refresh (Job A)
+- Leaderboard: 48837 traders fetched, 5 shortlisted
+- Shortlist change: +2 new, -2 dropped
+-   +0xaa8253fb249498d0b6c31106539aaea0c76b9556
+-   +0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd
+-   -0x03ef8f736498047c3349bb2c18311d1bb4a79054
+-   -0x6dbde1a1e0f199b0252e593a422b9340af03075a
+- #1 0x7accb9f2... acc=$3,893,498 month=$360,950 edge=614bps
+- #2 0xf02d028f... acc=$10,147,127 month=$3,276,040 edge=2245bps
+- #3 0xaa8253fb... acc=$2,438,650 month=$192,249 edge=198bps
+- #4 0x803d77ff... acc=$4,258,326 month=$2,737,048 edge=2476bps
+- #5 0x10e14ba2... acc=$19,118,215 month=$615,942 edge=227bps
+- Current positions across the shortlist:
+-   0x7accb9f2... no open positions
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0xaa8253fb... 2 positions: LONG VVV x3, LONG ZEC x10
+-   0x803d77ff... 1 positions: SHORT WLFI x5
+-   0x10e14ba2... 3 positions: LONG BTC x3, LONG HYPE x3, LONG PUMP x3
+
 ## 2026-12-24
 
 ### 23:58 UTC — Position poll (Job B)
