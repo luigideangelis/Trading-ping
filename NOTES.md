@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-25
 
+### 19:37 UTC — Position poll (Job B)
+- 2 signals
+- NEW LONG VVV x3 (0xaa8253fb...)
+- NEW LONG ZEC x10 (0xaa8253fb...)
+- Portfolio equity: $19,727.58 (+97.28%)
+
 ### 16:30 UTC — Daily refresh (Job A)
 - Leaderboard: 48837 traders fetched, 5 shortlisted
 - Shortlist change: +2 new, -2 dropped

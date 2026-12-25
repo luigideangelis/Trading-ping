@@ -13076,5 +13076,31 @@
     "leverage": 3,
     "unrealized_pnl": 42.600003,
     "liquidation_price": 30.6551200754
+  },
+  {
+    "ts": "2026-12-25T19:37:03.733527+00:00",
+    "trader": "0xaa8253fb249498d0b6c31106539aaea0c76b9556",
+    "type": "NEW",
+    "coin": "VVV",
+    "side": "LONG",
+    "size": 70.23,
+    "entry_price": 22.657,
+    "position_value_usd": 2265.19842,
+    "leverage": 3,
+    "unrealized_pnl": 673.99371,
+    "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-25T19:37:03.733527+00:00",
+    "trader": "0xaa8253fb249498d0b6c31106539aaea0c76b9556",
+    "type": "NEW",
+    "coin": "ZEC",
+    "side": "LONG",
+    "size": 699.02,
+    "entry_price": 858.9705,
+    "position_value_usd": 560704.9126,
+    "leverage": 10,
+    "unrealized_pnl": -39732.6874,
+    "liquidation_price": 0.0
   }
 ]
