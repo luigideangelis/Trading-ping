@@ -4,6 +4,27 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-26
 
+### 15:39 UTC — Daily refresh (Job A)
+- Leaderboard: 48886 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0xdcb0b5e41d6ed4dd834316d4177d73452014f983
+-   +0x6dbde1a1e0f199b0252e593a422b9340af03075a
+-   +0x61387d7e85508811de339276e013e0517f3782ad
+-   -0xf02d028ffeddc120a3ec59602a6617303ca55eb3
+-   -0x803d77ff0fc1a2be003e74e04b6bec99dc8178f0
+-   -0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd
+- #1 0x7accb9f2... acc=$3,938,111 month=$339,558 edge=591bps
+- #2 0xdcb0b5e4... acc=$2,269,056 month=$54,936 edge=8bps
+- #3 0x6dbde1a1... acc=$14,651,759 month=$1,854,748 edge=2778bps
+- #4 0xaa8253fb... acc=$2,474,308 month=$191,830 edge=246bps
+- #5 0x61387d7e... acc=$133,288 month=$80,303 edge=40bps
+- Current positions across the shortlist:
+-   0x7accb9f2... no open positions
+-   0xdcb0b5e4... no open positions
+-   0x6dbde1a1... no open positions
+-   0xaa8253fb... 2 positions: LONG VVV x3, LONG ZEC x10
+-   0x61387d7e... no open positions
+
 ### 04:59 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT SPX x5 (0xa20fb0c9...) — trader no longer on shortlist
