@@ -13116,5 +13116,19 @@
     "leverage": 5,
     "unrealized_pnl": 340.063872,
     "liquidation_price": 375.0595055119
+  },
+  {
+    "ts": "2026-12-26T04:59:17.940695+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "SPX",
+    "side": "SHORT",
+    "size": 43894.4,
+    "entry_price": 0.42382,
+    "position_value_usd": 11966.052384,
+    "leverage": 5,
+    "unrealized_pnl": 6637.669601,
+    "liquidation_price": 14.8020597539
   }
 ]
