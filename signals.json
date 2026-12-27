@@ -13130,5 +13130,19 @@
     "leverage": 5,
     "unrealized_pnl": 6637.669601,
     "liquidation_price": 14.8020597539
+  },
+  {
+    "ts": "2026-12-27T15:55:43.423602+00:00",
+    "trader": "0x47f5a6397b79deaaca5c456503e7c1a49357b942",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "AERO",
+    "side": "SHORT",
+    "size": 91469.0,
+    "entry_price": 0.659249,
+    "position_value_usd": 37246.1768,
+    "leverage": 3,
+    "unrealized_pnl": 23054.705683,
+    "liquidation_price": 8.0931928611
   }
 ]

@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-27
+
+### 15:55 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT AERO x3 (0x47f5a639...) — trader no longer on shortlist
+- Portfolio equity: $19,523.24 (+95.23%)
+
 ## 2026-12-26
 
 ### 15:39 UTC — Daily refresh (Job A)
