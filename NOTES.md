@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-27
 
+### 20:28 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG APT x10 (0xa20fb0c9...) — trader no longer on shortlist
+- Portfolio equity: $19,358.31 (+93.58%)
+
 ### 16:03 UTC — Daily refresh (Job A)
 - Leaderboard: 48887 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
