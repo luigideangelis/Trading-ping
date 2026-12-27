@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-27
 
+### 16:03 UTC — Daily refresh (Job A)
+- Leaderboard: 48887 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x535694f279284faee42c7764dc2eee958d255a14
+-   +0xf02d028ffeddc120a3ec59602a6617303ca55eb3
+-   +0xe71cbf47fff309813bcea54f3ecf49a5f129264d
+-   +0x10e14ba2d77263543be1bdb2851b0933ddf4f4bd
+-   -0x7accb9f26d396749c58a8a004bc1e41999c6f76c
+-   -0xdcb0b5e41d6ed4dd834316d4177d73452014f983
+-   -0x6dbde1a1e0f199b0252e593a422b9340af03075a
+-   -0xaa8253fb249498d0b6c31106539aaea0c76b9556
+- #1 0x535694f2... acc=$2,271,943 month=$136,478 edge=110bps
+- #2 0xf02d028f... acc=$10,459,702 month=$3,282,709 edge=2228bps
+- #3 0x61387d7e... acc=$133,211 month=$95,668 edge=58bps
+- #4 0xe71cbf47... acc=$3,812,411 month=$797,507 edge=995bps
+- #5 0x10e14ba2... acc=$19,519,909 month=$488,021 edge=231bps
+- Current positions across the shortlist:
+-   0x535694f2... no open positions
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0x61387d7e... no open positions
+-   0xe71cbf47... 2 positions: LONG BTC x20, LONG ZEC x10
+-   0x10e14ba2... 3 positions: LONG BTC x3, LONG HYPE x3, LONG PUMP x3
+
 ### 15:55 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT AERO x3 (0x47f5a639...) — trader no longer on shortlist
