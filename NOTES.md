@@ -2,6 +2,15 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-28
+
+### 18:42 UTC — Position poll (Job B)
+- 3 signals
+- CLOSED SHORT ETH x20 (0xc435249d...) — trader no longer on shortlist
+- CLOSED SHORT XRP x5 (0xf6f371fb...) — trader no longer on shortlist
+- CLOSED SHORT HYPE x10 (0xcac19662...) — trader no longer on shortlist
+- Portfolio equity: $20,138.26 (+101.38%)
+
 ## 2026-12-27
 
 ### 20:28 UTC — Position poll (Job B)

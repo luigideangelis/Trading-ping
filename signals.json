@@ -13158,5 +13158,47 @@
     "leverage": 10,
     "unrealized_pnl": -491.948585,
     "liquidation_price": 0.0
+  },
+  {
+    "ts": "2026-12-28T18:42:39.197788+00:00",
+    "trader": "0xc435249d0e837efa5eb431ad74c9fa8889f2c905",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "ETH",
+    "side": "SHORT",
+    "size": 0.56,
+    "entry_price": 2704.38,
+    "position_value_usd": 854.448,
+    "leverage": 20,
+    "unrealized_pnl": 660.006635,
+    "liquidation_price": 434600.3844170168
+  },
+  {
+    "ts": "2026-12-28T18:42:39.197788+00:00",
+    "trader": "0xf6f371fb269f8e7c078e340fb8d3a253463247f8",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "XRP",
+    "side": "SHORT",
+    "size": 442942.0,
+    "entry_price": 1.346587,
+    "position_value_usd": 339094.2481,
+    "leverage": 5,
+    "unrealized_pnl": 257365.7938,
+    "liquidation_price": 2.8751615195
+  },
+  {
+    "ts": "2026-12-28T18:42:39.197788+00:00",
+    "trader": "0xcac19662ec88d23fa1c81ac0e8570b0cf2ff26b3",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "HYPE",
+    "side": "SHORT",
+    "size": 0.34,
+    "entry_price": 88.3558,
+    "position_value_usd": 22.96496,
+    "leverage": 10,
+    "unrealized_pnl": 7.076012,
+    "liquidation_price": 36697027.75753501
   }
 ]
