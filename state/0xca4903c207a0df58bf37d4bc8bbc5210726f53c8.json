@@ -1,56 +1,56 @@
 {
-  "account_value": 17508426.256188,
+  "account_value": 16962753.777046,
   "positions": [
     {
       "coin": "XRP",
       "side": "SHORT",
       "size": 664985.0,
       "entry_price": 0.946629,
-      "position_value_usd": 535618.8181,
+      "position_value_usd": 523489.4917,
       "leverage": 20,
-      "unrealized_pnl": 93875.547147,
-      "liquidation_price": 25.0665409495
+      "unrealized_pnl": 106004.873547,
+      "liquidation_price": 24.2783073647
     },
     {
       "coin": "SOL",
       "side": "SHORT",
       "size": 76567.91,
       "entry_price": 75.0286,
-      "position_value_usd": 4666431.27495,
+      "position_value_usd": 4563217.73227,
       "leverage": 20,
-      "unrealized_pnl": 1078356.550499,
-      "liquidation_price": 271.6501755126
+      "unrealized_pnl": 1181570.093179,
+      "liquidation_price": 263.6148546233
     },
     {
       "coin": "BTC",
       "side": "SHORT",
       "size": 922.60609,
       "entry_price": 52839.8,
-      "position_value_usd": 46299141.41447,
+      "position_value_usd": 45298482.849256,
       "leverage": 40,
-      "unrealized_pnl": 2451218.19076,
-      "liquidation_price": 67885.4963078097
+      "unrealized_pnl": 3451876.755974,
+      "liquidation_price": 66239.0578381862
     },
     {
       "coin": "DOGE",
       "side": "SHORT",
       "size": 9136000.0,
       "entry_price": 0.062403,
-      "position_value_usd": 447161.52,
+      "position_value_usd": 438171.696,
       "leverage": 10,
-      "unrealized_pnl": 122952.315733,
-      "liquidation_price": 1.7727989621
+      "unrealized_pnl": 131942.139733,
+      "liquidation_price": 1.7171036121
     },
     {
       "coin": "ETH",
       "side": "SHORT",
       "size": 7490.4731,
       "entry_price": 2129.44,
-      "position_value_usd": 12034568.606115,
+      "position_value_usd": 11784761.32823,
       "leverage": 25,
-      "unrealized_pnl": 3916000.125436,
-      "liquidation_price": 3771.0445958632
+      "unrealized_pnl": 4165807.403321,
+      "liquidation_price": 3669.001450769
     }
   ],
-  "timestamp_ms": 1798403289270
+  "timestamp_ms": 1798418639510
 }
