@@ -4,6 +4,21 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-29
 
+### 18:36 UTC — Position poll (Job B)
+- 11 signals
+- NEW SHORT PUMP x10 (0x77eeda19...)
+- NEW SHORT ADA x10 (0x77eeda19...)
+- NEW SHORT ZEC x10 (0x77eeda19...)
+- NEW LONG SOL x20 (0x77eeda19...)
+- NEW LONG ETH x25 (0x77eeda19...)
+- NEW LONG NEAR x10 (0x77eeda19...)
+- NEW LONG WLD x10 (0x2025137a...)
+- NEW LONG GRASS x3 (0x2025137a...)
+- NEW LONG SPX x5 (0x2025137a...)
+- NEW LONG FARTCOIN x5 (0x2025137a...)
+- NEW LONG ZEC x10 (0x2025137a...)
+- Portfolio equity: $20,266.62 (+102.67%)
+
 ### 17:11 UTC — Daily refresh (Job A)
 - Leaderboard: 48897 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
