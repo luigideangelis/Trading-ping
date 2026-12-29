@@ -2,6 +2,29 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-29
+
+### 17:11 UTC — Daily refresh (Job A)
+- Leaderboard: 48897 traders fetched, 5 shortlisted
+- Shortlist change: +3 new, -3 dropped
+-   +0xe71cbf47fff309813bcea54f3ecf49a5f129264d
+-   +0x77eeda199553e33b246e4b4666849b9ad0972902
+-   +0x2025137a136bea7446deba681cbfc7cf1970840e
+-   -0x535694f279284faee42c7764dc2eee958d255a14
+-   -0x7accb9f26d396749c58a8a004bc1e41999c6f76c
+-   -0x61387d7e85508811de339276e013e0517f3782ad
+- #1 0xe71cbf47... acc=$3,839,900 month=$717,921 edge=896bps
+- #2 0xf02d028f... acc=$9,913,041 month=$2,601,751 edge=1766bps
+- #3 0xb4caaff7... acc=$2,384,803 month=$121,689 edge=130bps
+- #4 0x77eeda19... acc=$2,443,745 month=$2,602,437 edge=1238bps
+- #5 0x2025137a... acc=$3,917,112 month=$246,046 edge=32bps
+- Current positions across the shortlist:
+-   0xe71cbf47... 2 positions: LONG BTC x20, LONG ZEC x10
+-   0xf02d028f... 1 positions: SHORT HYPE x10
+-   0xb4caaff7... no open positions
+-   0x77eeda19... 6 positions: LONG ETH x25, LONG SOL x20, SHORT ADA x10, LONG NEAR x10, SHORT PUMP x10, SHORT ZEC x10
+-   0x2025137a... 5 positions: LONG WLD x10, LONG GRASS x3, LONG FARTCOIN x5, LONG SPX x5, LONG ZEC x10
+
 ## 2026-12-28
 
 ### 19:58 UTC — Daily refresh (Job A)
