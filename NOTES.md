@@ -4,6 +4,17 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 16:01 UTC — Position poll (Job B)
+- 7 signals
+- CLOSED LONG WLD x10 (0x2025137a...)
+- CLOSED LONG GRASS x3 (0x2025137a...)
+- CLOSED LONG FARTCOIN x5 (0x2025137a...)
+- CLOSED LONG SPX x5 (0x2025137a...)
+- CLOSED LONG ZEC x10 (0x2025137a...)
+- CLOSED SHORT TAO x5 (0xa20fb0c9...) — trader no longer on shortlist
+- CLOSED LONG PUMP x3 (0x10e14ba2...) — trader no longer on shortlist
+- Portfolio equity: $19,930.76 (+99.31%)
+
 ### 07:41 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED LONG HYPE x10 (0xffe4e398...) — trader no longer on shortlist

@@ -1,26 +1,26 @@
 {
-  "account_value": 268039.5811,
+  "account_value": 210747.802198,
   "positions": [
     {
       "coin": "ZEC",
       "side": "LONG",
       "size": 154.42,
       "entry_price": 1099.5364,
-      "position_value_usd": 146522.9612,
+      "position_value_usd": 145976.3144,
       "leverage": 10,
-      "unrealized_pnl": -23267.4508,
-      "liquidation_price": 0.0
+      "unrealized_pnl": -23814.0976,
+      "liquidation_price": 138.9908257861
     },
     {
       "coin": "PAXG",
       "side": "SHORT",
       "size": 483.61,
       "entry_price": 4089.277,
-      "position_value_usd": 1712753.176,
+      "position_value_usd": 1703226.059,
       "leverage": 10,
-      "unrealized_pnl": 264862.391771,
-      "liquidation_price": 3886.3795384908
+      "unrealized_pnl": 274389.508771,
+      "liquidation_price": 3754.8458379548
     }
   ],
-  "timestamp_ms": 1798616513117
+  "timestamp_ms": 1798646500016
 }
