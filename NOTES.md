@@ -2,6 +2,14 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2026-12-30
+
+### 00:13 UTC — Position poll (Job B)
+- 2 signals
+- CLOSED SHORT BTC x40 (0xb947763b...) — trader no longer on shortlist
+- CLOSED SHORT ZRO x5 (0x7a6d5fc5...) — trader no longer on shortlist
+- Portfolio equity: $20,262.42 (+102.62%)
+
 ## 2026-12-29
 
 ### 18:36 UTC — Position poll (Job B)
