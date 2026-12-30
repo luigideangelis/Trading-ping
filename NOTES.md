@@ -4,6 +4,46 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 21:52 UTC — Position poll (Job B)
+- 36 signals
+- NEW SHORT HYPE x10 (0x6463f53d...)
+- NEW LONG TAO x5 (0x99466e1f...)
+- NEW LONG ETH x20 (0x99466e1f...)
+- NEW LONG GRAM x5 (0x99466e1f...)
+- NEW LONG AVAX x10 (0x99466e1f...)
+- NEW LONG AAVE x10 (0x99466e1f...)
+- NEW LONG LTC x10 (0x99466e1f...)
+- NEW LONG SUI x10 (0x99466e1f...)
+- NEW LONG NEAR x10 (0x99466e1f...)
+- NEW LONG CASHCAT x3 (0x99466e1f...)
+- NEW LONG PYTH x5 (0x99466e1f...)
+- NEW LONG BTC x20 (0x99466e1f...)
+- NEW LONG PURR x3 (0x99466e1f...)
+- NEW LONG ENA x10 (0x99466e1f...)
+- NEW LONG JUP x10 (0x99466e1f...)
+- NEW LONG PONS x3 (0x99466e1f...)
+- NEW LONG SOL x20 (0x99466e1f...)
+- NEW LONG LINK x10 (0x99466e1f...)
+- NEW LONG ZRO x5 (0x99466e1f...)
+- NEW LONG FARTCOIN x5 (0x99466e1f...)
+- NEW LONG ZEC x10 (0x99466e1f...)
+- NEW LONG HYPE x10 (0x99466e1f...)
+- NEW LONG WLD x10 (0x99466e1f...)
+- NEW LONG LIT x5 (0x99466e1f...)
+- NEW LONG PUMP x10 (0x99466e1f...)
+- NEW LONG XRP x20 (0x99466e1f...)
+- NEW LONG kPEPE x10 (0x99466e1f...)
+- NEW LONG XMR x5 (0x99466e1f...)
+- NEW LONG BTC x30 (0xfd7777d5...)
+- NEW SHORT WLD x10 (0x33b7e8a4...)
+- NEW SHORT LIT x2 (0x33b7e8a4...)
+- NEW SHORT ZEC x10 (0x33b7e8a4...)
+- NEW SHORT HYPE x2 (0x33b7e8a4...)
+- NEW LONG BTC x20 (0x33b7e8a4...)
+- NEW SHORT AVAX x10 (0x33b7e8a4...)
+- CLOSED SHORT HYPE x10 (0x4fe260d1...) — trader no longer on shortlist
+- Portfolio equity: $20,054.39 (+100.54%)
+
 ### 16:57 UTC — Daily refresh (Job A)
 - Leaderboard: 48873 traders fetched, 5 shortlisted
 - Shortlist change: +4 new, -4 dropped
