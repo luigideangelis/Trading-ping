@@ -4,6 +4,11 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-30
 
+### 07:41 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG HYPE x10 (0xffe4e398...) — trader no longer on shortlist
+- Portfolio equity: $20,001.40 (+100.01%)
+
 ### 00:13 UTC — Position poll (Job B)
 - 2 signals
 - CLOSED SHORT BTC x40 (0xb947763b...) — trader no longer on shortlist
