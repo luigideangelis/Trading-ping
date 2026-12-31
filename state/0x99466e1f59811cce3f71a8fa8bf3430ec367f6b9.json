@@ -1,14 +1,14 @@
 {
-  "account_value": 9342413.02337,
+  "account_value": 7093063.941955,
   "positions": [
     {
-      "coin": "BTC",
+      "coin": "TAO",
       "side": "LONG",
-      "size": 100.05816,
-      "entry_price": 49521.8,
-      "position_value_usd": 5090058.65736,
-      "leverage": 20,
-      "unrealized_pnl": 134995.185258,
+      "size": 10000.0,
+      "entry_price": 173.07,
+      "position_value_usd": 1575100.0,
+      "leverage": 5,
+      "unrealized_pnl": -155603.99629,
       "liquidation_price": 0.0
     },
     {
@@ -16,19 +16,19 @@
       "side": "LONG",
       "size": 6500.8265,
       "entry_price": 1597.53,
-      "position_value_usd": 10616174.715825,
+      "position_value_usd": 10273906.2006,
       "leverage": 20,
-      "unrealized_pnl": 230907.174425,
-      "liquidation_price": 0.0
+      "unrealized_pnl": -111361.3408,
+      "liquidation_price": 206.8254464127
     },
     {
-      "coin": "SOL",
+      "coin": "GRAM",
       "side": "LONG",
-      "size": 40950.82,
-      "entry_price": 66.4607,
-      "position_value_usd": 2483462.4789,
-      "leverage": 20,
-      "unrealized_pnl": -238159.740798,
+      "size": 1500000.0,
+      "entry_price": 0.771062,
+      "position_value_usd": 1027800.0,
+      "leverage": 5,
+      "unrealized_pnl": -128793.611,
       "liquidation_price": 0.0
     },
     {
@@ -36,59 +36,9 @@
       "side": "LONG",
       "size": 200000.0,
       "entry_price": 5.882,
-      "position_value_usd": 1134280.0,
+      "position_value_usd": 1101400.0,
       "leverage": 10,
-      "unrealized_pnl": -42124.995139,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "LTC",
-      "side": "LONG",
-      "size": 30000.0,
-      "entry_price": 43.2495,
-      "position_value_usd": 1240080.0,
-      "leverage": 10,
-      "unrealized_pnl": -57407.52896,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "SUI",
-      "side": "LONG",
-      "size": 3000000.0,
-      "entry_price": 0.59714,
-      "position_value_usd": 1688010.0,
-      "leverage": 10,
-      "unrealized_pnl": -103421.071782,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "kPEPE",
-      "side": "LONG",
-      "size": 469121200.0,
-      "entry_price": 0.00301,
-      "position_value_usd": 1816437.2864,
-      "leverage": 10,
-      "unrealized_pnl": 403938.208063,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "LINK",
-      "side": "LONG",
-      "size": 200000.0,
-      "entry_price": 7.3932,
-      "position_value_usd": 1537058.0,
-      "leverage": 10,
-      "unrealized_pnl": 58416.86478,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "XRP",
-      "side": "LONG",
-      "size": 2000000.0,
-      "entry_price": 0.750779,
-      "position_value_usd": 1516500.0,
-      "leverage": 20,
-      "unrealized_pnl": 14940.99278,
+      "unrealized_pnl": -75004.995139,
       "liquidation_price": 0.0
     },
     {
@@ -96,29 +46,29 @@
       "side": "LONG",
       "size": 15000.0,
       "entry_price": 91.5067,
-      "position_value_usd": 1445820.0,
+      "position_value_usd": 1393230.0,
       "leverage": 10,
-      "unrealized_pnl": 73219.40839,
+      "unrealized_pnl": 20629.40839,
       "liquidation_price": 0.0
     },
     {
-      "coin": "WLD",
+      "coin": "LTC",
       "side": "LONG",
-      "size": 9000423.0,
-      "entry_price": 0.19081,
-      "position_value_usd": 2286917.48007,
+      "size": 30000.0,
+      "entry_price": 43.2495,
+      "position_value_usd": 1199010.0,
       "leverage": 10,
-      "unrealized_pnl": 569529.62203,
+      "unrealized_pnl": -98477.52896,
       "liquidation_price": 0.0
     },
     {
-      "coin": "ZRO",
+      "coin": "SUI",
       "side": "LONG",
-      "size": 2004750.5,
-      "entry_price": 0.73127,
-      "position_value_usd": 1199321.93912,
-      "leverage": 5,
-      "unrealized_pnl": -266706.913739,
+      "size": 3000000.0,
+      "entry_price": 0.59714,
+      "position_value_usd": 1641330.0,
+      "leverage": 10,
+      "unrealized_pnl": -150101.071782,
       "liquidation_price": 0.0
     },
     {
@@ -126,129 +76,9 @@
       "side": "LONG",
       "size": 1000000.0,
       "entry_price": 2.7415,
-      "position_value_usd": 2629830.0,
+      "position_value_usd": 2532900.0,
       "leverage": 10,
-      "unrealized_pnl": -111675.13243,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "PYTH",
-      "side": "LONG",
-      "size": 10000000.0,
-      "entry_price": 0.044355,
-      "position_value_usd": 415930.0,
-      "leverage": 5,
-      "unrealized_pnl": -27620.041704,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "JUP",
-      "side": "LONG",
-      "size": 6000000.0,
-      "entry_price": 0.188139,
-      "position_value_usd": 1195176.0,
-      "leverage": 10,
-      "unrealized_pnl": 66337.18029,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "TAO",
-      "side": "LONG",
-      "size": 10000.0,
-      "entry_price": 173.07,
-      "position_value_usd": 1567400.0,
-      "leverage": 5,
-      "unrealized_pnl": -163303.99629,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "ENA",
-      "side": "LONG",
-      "size": 11315915.0,
-      "entry_price": 0.088216,
-      "position_value_usd": 1435084.3403,
-      "leverage": 10,
-      "unrealized_pnl": 436834.059969,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "PURR",
-      "side": "LONG",
-      "size": 15000000.0,
-      "entry_price": 0.072307,
-      "position_value_usd": 1113885.0,
-      "leverage": 3,
-      "unrealized_pnl": 29277.830874,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "HYPE",
-      "side": "LONG",
-      "size": 124956.46,
-      "entry_price": 62.313,
-      "position_value_usd": 8741579.07222,
-      "leverage": 10,
-      "unrealized_pnl": 955163.21165,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "FARTCOIN",
-      "side": "LONG",
-      "size": 10000000.0,
-      "entry_price": 0.05604,
-      "position_value_usd": 641900.0,
-      "leverage": 5,
-      "unrealized_pnl": 81443.456898,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "PUMP",
-      "side": "LONG",
-      "size": 600432400.0,
-      "entry_price": 0.002194,
-      "position_value_usd": 2154951.8836,
-      "leverage": 10,
-      "unrealized_pnl": 837559.132629,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "ZEC",
-      "side": "LONG",
-      "size": 4987.8,
-      "entry_price": 835.5871,
-      "position_value_usd": 5245802.93304,
-      "leverage": 10,
-      "unrealized_pnl": 1078061.279778,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "LIT",
-      "side": "LONG",
-      "size": 700000.0,
-      "entry_price": 2.194678,
-      "position_value_usd": 1747760.0,
-      "leverage": 5,
-      "unrealized_pnl": 211484.852092,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "XMR",
-      "side": "LONG",
-      "size": 3317.103,
-      "entry_price": 295.726,
-      "position_value_usd": 1333342.72188,
-      "leverage": 5,
-      "unrealized_pnl": 352389.013161,
-      "liquidation_price": 0.0
-    },
-    {
-      "coin": "GRAM",
-      "side": "LONG",
-      "size": 1500000.0,
-      "entry_price": 0.771062,
-      "position_value_usd": 1050180.0,
-      "leverage": 5,
-      "unrealized_pnl": -106413.611,
+      "unrealized_pnl": -208605.13243,
       "liquidation_price": 0.0
     },
     {
@@ -256,9 +86,59 @@
       "side": "LONG",
       "size": 10000000.0,
       "entry_price": 0.051239,
-      "position_value_usd": 490700.0,
+      "position_value_usd": 450460.0,
       "leverage": 3,
-      "unrealized_pnl": -21693.236647,
+      "unrealized_pnl": -61933.236647,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "PYTH",
+      "side": "LONG",
+      "size": 10000000.0,
+      "entry_price": 0.044355,
+      "position_value_usd": 390220.0,
+      "leverage": 5,
+      "unrealized_pnl": -53330.041704,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "BTC",
+      "side": "LONG",
+      "size": 100.05816,
+      "entry_price": 49521.8,
+      "position_value_usd": 4914056.35392,
+      "leverage": 20,
+      "unrealized_pnl": -41007.118182,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "PURR",
+      "side": "LONG",
+      "size": 15000000.0,
+      "entry_price": 0.072307,
+      "position_value_usd": 1113840.0,
+      "leverage": 3,
+      "unrealized_pnl": 29232.830874,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "ENA",
+      "side": "LONG",
+      "size": 11315915.0,
+      "entry_price": 0.088216,
+      "position_value_usd": 1375223.14995,
+      "leverage": 10,
+      "unrealized_pnl": 376972.869619,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "JUP",
+      "side": "LONG",
+      "size": 6000000.0,
+      "entry_price": 0.188139,
+      "position_value_usd": 1122792.0,
+      "leverage": 10,
+      "unrealized_pnl": -6046.81971,
       "liquidation_price": 0.0
     },
     {
@@ -266,11 +146,131 @@
       "side": "LONG",
       "size": 3771972.0,
       "entry_price": 0.117928,
-      "position_value_usd": 446299.72704,
+      "position_value_usd": 408202.80984,
       "leverage": 3,
-      "unrealized_pnl": 1475.662291,
+      "unrealized_pnl": -36621.254909,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "SOL",
+      "side": "LONG",
+      "size": 40950.82,
+      "entry_price": 66.4607,
+      "position_value_usd": 2427196.05222,
+      "leverage": 20,
+      "unrealized_pnl": -294426.167478,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "LINK",
+      "side": "LONG",
+      "size": 200000.0,
+      "entry_price": 7.3932,
+      "position_value_usd": 1474040.0,
+      "leverage": 10,
+      "unrealized_pnl": -4601.13522,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "ZRO",
+      "side": "LONG",
+      "size": 2004750.5,
+      "entry_price": 0.73127,
+      "position_value_usd": 1135651.06324,
+      "leverage": 5,
+      "unrealized_pnl": -330377.789619,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "FARTCOIN",
+      "side": "LONG",
+      "size": 10000000.0,
+      "entry_price": 0.05604,
+      "position_value_usd": 602100.0,
+      "leverage": 5,
+      "unrealized_pnl": 41643.456898,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "ZEC",
+      "side": "LONG",
+      "size": 4487.8,
+      "entry_price": 835.5871,
+      "position_value_usd": 4586531.6,
+      "leverage": 10,
+      "unrealized_pnl": 836583.528821,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "HYPE",
+      "side": "LONG",
+      "size": 114956.46,
+      "entry_price": 62.313,
+      "position_value_usd": 8020512.2142,
+      "leverage": 10,
+      "unrealized_pnl": 857226.671804,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "WLD",
+      "side": "LONG",
+      "size": 9000423.0,
+      "entry_price": 0.19081,
+      "position_value_usd": 2027795.3019,
+      "leverage": 10,
+      "unrealized_pnl": 310407.44386,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "LIT",
+      "side": "LONG",
+      "size": 700000.0,
+      "entry_price": 2.194678,
+      "position_value_usd": 1652770.0,
+      "leverage": 5,
+      "unrealized_pnl": 116494.852092,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "PUMP",
+      "side": "LONG",
+      "size": 550432400.0,
+      "entry_price": 0.002194,
+      "position_value_usd": 1990363.5584,
+      "leverage": 10,
+      "unrealized_pnl": 782674.47724,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "XRP",
+      "side": "LONG",
+      "size": 2000000.0,
+      "entry_price": 0.750779,
+      "position_value_usd": 1478160.0,
+      "leverage": 20,
+      "unrealized_pnl": -23399.00722,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "kPEPE",
+      "side": "LONG",
+      "size": 469121200.0,
+      "entry_price": 0.00301,
+      "position_value_usd": 1757797.1364,
+      "leverage": 10,
+      "unrealized_pnl": 345298.058063,
+      "liquidation_price": 0.0
+    },
+    {
+      "coin": "XMR",
+      "side": "LONG",
+      "size": 3317.103,
+      "entry_price": 295.726,
+      "position_value_usd": 1310222.51397,
+      "leverage": 5,
+      "unrealized_pnl": 329268.805251,
       "liquidation_price": 0.0
     }
   ],
-  "timestamp_ms": 1798712445335
+  "timestamp_ms": 1798741780010
 }

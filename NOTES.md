@@ -4,6 +4,24 @@ _Auto-generated. Newest entry at top._
 
 ## 2026-12-31
 
+### 18:29 UTC — Position poll (Job B)
+- 14 signals
+- NEW LONG ZEC x10 (0xbf5a73e7...)
+- NEW LONG ZK x5 (0xbf5a73e7...)
+- NEW SHORT BTC x10 (0xbf5a73e7...)
+- NEW LONG ETH x20 (0xbf5a73e7...)
+- NEW SHORT XRP x20 (0xa1d4fc32...)
+- NEW SHORT SUI x10 (0xa1d4fc32...)
+- NEW SHORT ADA x10 (0xa1d4fc32...)
+- NEW SHORT XRP x20 (0x94b227df...)
+- NEW SHORT BTC x20 (0x94b227df...)
+- NEW SHORT HYPE x10 (0x94b227df...)
+- NEW SHORT SOL x20 (0x94b227df...)
+- NEW SHORT DOGE x10 (0x94b227df...)
+- NEW SHORT ETH x20 (0x94b227df...)
+- CLOSED SHORT ALGO x5 (0xa20fb0c9...) — trader no longer on shortlist
+- Portfolio equity: $20,043.48 (+100.43%)
+
 ### 17:07 UTC — Daily refresh (Job A)
 - Leaderboard: 49179 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped

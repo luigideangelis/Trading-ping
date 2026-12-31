@@ -1,0 +1,36 @@
+{
+  "account_value": 15859.9735,
+  "positions": [
+    {
+      "coin": "SUI",
+      "side": "SHORT",
+      "size": 67137.2,
+      "entry_price": 0.58557,
+      "position_value_usd": 36731.433492,
+      "leverage": 10,
+      "unrealized_pnl": 2582.535119,
+      "liquidation_price": 9.0517478721
+    },
+    {
+      "coin": "XRP",
+      "side": "SHORT",
+      "size": 34601.0,
+      "entry_price": 0.791677,
+      "position_value_usd": 25573.5991,
+      "leverage": 20,
+      "unrealized_pnl": 1819.219715,
+      "liquidation_price": 17.6433471614
+    },
+    {
+      "coin": "ADA",
+      "side": "SHORT",
+      "size": 258533.0,
+      "entry_price": 0.129401,
+      "position_value_usd": 32089.11596,
+      "leverage": 10,
+      "unrealized_pnl": 1365.336349,
+      "liquidation_price": 2.3326487903
+    }
+  ],
+  "timestamp_ms": 1798741766476
+}
