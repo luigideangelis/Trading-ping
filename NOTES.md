@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2027-01-01
+
+### 07:56 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED LONG BTC x20 (0x5d2822d7...) — trader no longer on shortlist
+- Portfolio equity: $19,743.33 (+97.43%)
+
 ## 2026-12-31
 
 ### 18:29 UTC — Position poll (Job B)
