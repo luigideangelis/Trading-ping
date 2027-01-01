@@ -14172,5 +14172,32 @@
     "leverage": 20,
     "unrealized_pnl": 7048048.289859,
     "liquidation_price": 39035.2145675011
+  },
+  {
+    "ts": "2027-01-01T22:35:48.723156+00:00",
+    "trader": "0xf02d16a272a842f8bac1d9a9e773aba1933454c6",
+    "type": "NEW",
+    "coin": "HYPE",
+    "side": "LONG",
+    "size": 234499.46,
+    "entry_price": 63.8791,
+    "position_value_usd": 16673380.60492,
+    "leverage": 5,
+    "unrealized_pnl": 1693754.29525,
+    "liquidation_price": 19.2525912865
+  },
+  {
+    "ts": "2027-01-01T22:35:48.723156+00:00",
+    "trader": "0xa20fb0c9e04063eec5be286e9269028d966646fa",
+    "type": "CLOSED",
+    "reason": "dropped_trader_exit",
+    "coin": "MORPHO",
+    "side": "SHORT",
+    "size": 29294.1,
+    "entry_price": 2.36258,
+    "position_value_usd": 44362.98504,
+    "leverage": 5,
+    "unrealized_pnl": 24846.893404,
+    "liquidation_price": 15.3276479079
   }
 ]

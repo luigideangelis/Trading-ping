@@ -4,6 +4,12 @@ _Auto-generated. Newest entry at top._
 
 ## 2027-01-01
 
+### 22:36 UTC — Position poll (Job B)
+- 2 signals
+- NEW LONG HYPE x5 (0xf02d16a2...)
+- CLOSED SHORT MORPHO x5 (0xa20fb0c9...) — trader no longer on shortlist
+- Portfolio equity: $19,758.40 (+97.58%)
+
 ### 17:18 UTC — Daily refresh (Job A)
 - Leaderboard: 49284 traders fetched, 5 shortlisted
 - Shortlist change: +3 new, -3 dropped
