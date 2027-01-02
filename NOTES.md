@@ -2,6 +2,13 @@
 
 _Auto-generated. Newest entry at top._
 
+## 2027-01-02
+
+### 03:09 UTC — Position poll (Job B)
+- 1 signals
+- CLOSED SHORT HYPE x10 (0x6788e111...) — trader no longer on shortlist
+- Portfolio equity: $20,224.61 (+102.25%)
+
 ## 2027-01-01
 
 ### 22:36 UTC — Position poll (Job B)

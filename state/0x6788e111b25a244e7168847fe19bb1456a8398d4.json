@@ -1,26 +1,16 @@
 {
-  "account_value": 180928.118953,
+  "account_value": 128023.233902,
   "positions": [
     {
       "coin": "WLFI",
       "side": "LONG",
       "size": 20500000.0,
       "entry_price": 0.03228,
-      "position_value_usd": 131507.5,
+      "position_value_usd": 127838.0,
       "leverage": 5,
-      "unrealized_pnl": -530250.972106,
+      "unrealized_pnl": -533920.472106,
       "liquidation_price": 0.0
-    },
-    {
-      "coin": "HYPE",
-      "side": "SHORT",
-      "size": 3500.0,
-      "entry_price": 89.3533,
-      "position_value_usd": 248888.5,
-      "leverage": 10,
-      "unrealized_pnl": 63848.16345,
-      "liquidation_price": 305.8154903069
     }
   ],
-  "timestamp_ms": 1798842953521
+  "timestamp_ms": 1798859382897
 }
