@@ -4,6 +4,29 @@ _Auto-generated. Newest entry at top._
 
 ## 2027-01-02
 
+### 16:11 UTC — Daily refresh (Job A)
+- Leaderboard: 49077 traders fetched, 5 shortlisted
+- Shortlist change: +4 new, -4 dropped
+-   +0x3440f23a87f1950e7a88cd248fd270e92d1132c5
+-   +0xd47587702a91731dc1089b5db0932cf820151a91
+-   +0x6df99d59cdada18ade521e05edd5e6a2ec91b734
+-   +0xba5d9cc840745aeeeeedac5712e32f13ab8ea352
+-   -0xb4caaff781251594911cc76aec61cef46ba00894
+-   -0x4a96036fb1529561fa3eeeb2781fad2d4f25500e
+-   -0xf02d16a272a842f8bac1d9a9e773aba1933454c6
+-   -0xbf5a73e783866d34db7d76f07fda07daf22488ba
+- #1 0x3440f23a... acc=$1,979,443 month=$1,447,726 edge=2869bps
+- #2 0xd4758770... acc=$7,832,797 month=$3,593,958 edge=5179bps
+- #3 0x77eeda19... acc=$2,715,038 month=$2,440,127 edge=1250bps
+- #4 0x6df99d59... acc=$5,477,308 month=$4,083,872 edge=1127bps
+- #5 0xba5d9cc8... acc=$4,644,021 month=$2,432,769 edge=2113bps
+- Current positions across the shortlist:
+-   0x3440f23a... 5 positions: SHORT BTC x40, SHORT ETH x25, SHORT SOL x20, LONG XRP x20, LONG HYPE x10
+-   0xd4758770... 2 positions: SHORT UNI x10, SHORT HYPE x5
+-   0x77eeda19... 6 positions: LONG ETH x25, LONG SOL x20, SHORT ADA x10, LONG NEAR x10, SHORT PUMP x10, SHORT ZEC x10
+-   0x6df99d59... no open positions
+-   0xba5d9cc8... 7 positions: SHORT BTC x20, SHORT ETH x20, SHORT NEAR x10, SHORT HYPE x10, SHORT VVV x3, SHORT MON x5, SHORT GRAM x5
+
 ### 03:09 UTC — Position poll (Job B)
 - 1 signals
 - CLOSED SHORT HYPE x10 (0x6788e111...) — trader no longer on shortlist
